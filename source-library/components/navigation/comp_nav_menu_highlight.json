@@ -1,0 +1,50 @@
+{
+ "id": "comp_nav_menu_highlight",
+ "name": "Menu selection highlight",
+ "category": "navigation",
+ "description": "Orange slanted parallelogram with halftone dots; text removed in SVG",
+ "source_references": [
+  "main-30",
+  "main-34..36"
+ ],
+ "associated_assets": [
+  "assets/svg/menu_highlight_selected.svg",
+  "assets/extracted/menu/menu_highlight_selected_PLAY_with_text.png"
+ ],
+ "dimensions": [
+  {
+   "element": "mm_highlight",
+   "screen": "main_menu",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 42,
+    "y": 293,
+    "width": 436,
+    "height": 107
+   },
+   "normalized_bounds": {
+    "x": 0.0219,
+    "y": 0.2713,
+    "width": 0.2271,
+    "height": 0.0991
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {
+  "color_rgb": [
+   249,
+   89,
+   5
+  ]
+ },
+ "states": [
+  "selected"
+ ],
+ "animation_refs": [
+  "anim_menu_highlight_wipe_in"
+ ],
+ "confidence": 0.5,
+ "status": "partially_documented",
+ "notes": ""
+}

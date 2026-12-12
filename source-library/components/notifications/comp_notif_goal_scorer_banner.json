@@ -1,0 +1,21 @@
+{
+ "id": "comp_notif_goal_scorer_banner",
+ "name": "Goal scorer text banner",
+ "category": "notifications",
+ "description": "Text ¡RL_TEST_3 HA MARCADO! near top-centre",
+ "source_references": [
+  "match-06..11",
+  "match-18..22",
+  "match-30..31"
+ ],
+ "associated_assets": [],
+ "dimensions": "not_measured",
+ "styling": {},
+ "states": [],
+ "animation_refs": [
+  "anim_goal_banner_in_out"
+ ],
+ "confidence": 0.15,
+ "status": "not_measured",
+ "notes": ""
+}

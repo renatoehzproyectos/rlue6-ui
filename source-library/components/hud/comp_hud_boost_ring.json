@@ -1,0 +1,43 @@
+{
+ "id": "comp_hud_boost_ring",
+ "name": "Boost ring + infinity",
+ "category": "hud",
+ "description": "Circular boost meter (infinity = unlimited)",
+ "source_references": [
+  "match-00..35",
+  "AI sheet 1000568027"
+ ],
+ "associated_assets": [
+  "assets/svg/hud/01_boost_ring.svg",
+  "assets/svg/hud/02_infinity_sym.svg",
+  "assets/svg/hud/03_boost_meter_full.svg"
+ ],
+ "dimensions": [
+  {
+   "element": "hud_boost",
+   "screen": "hud",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 1609,
+    "y": 732,
+    "width": 251,
+    "height": 257
+   },
+   "normalized_bounds": {
+    "x": 0.838,
+    "y": 0.6778,
+    "width": 0.1307,
+    "height": 0.238
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {},
+ "states": [
+  "unlimited"
+ ],
+ "animation_refs": [],
+ "confidence": 0.45,
+ "status": "partially_documented",
+ "notes": "partial fill levels never observed"
+}

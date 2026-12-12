@@ -1,0 +1,17 @@
+{
+ "id": "comp_dialog_item_actions",
+ "name": "Dialog: ACCIONES DE OBJETO",
+ "category": "dialogs",
+ "description": "Modal with input and button over garage",
+ "source_references": [
+  "root-14"
+ ],
+ "associated_assets": [],
+ "dimensions": "not_measured",
+ "styling": {},
+ "states": [],
+ "animation_refs": [],
+ "confidence": 0.3,
+ "status": "not_measured",
+ "notes": ""
+}

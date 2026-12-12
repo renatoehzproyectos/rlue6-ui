@@ -1,0 +1,35 @@
+{
+ "not_observed": [
+  "Party / social interface",
+  "Notifications panel",
+  "News / events / seasonal",
+  "Store contents (SHOP only appears as a menu label)",
+  "Settings / controls / audio / video / accessibility",
+  "Player profile / competitive info",
+  "Scoreboard, match timer, team score",
+  "Demolition / overtime / pause / match-end / post-match results",
+  "Tooltips, context menus, error dialogs",
+  "Tournament and queue screens, match-found, party invites"
+ ],
+ "unverified_elements": [
+  "Every SVG/PNG derived from AI sprite sheets (Gemini/Nano Banana) - 149 files - never compared against game pixels",
+  "d-pad highlight direction per HUD prompt",
+  "boost ring partial fill / low-boost states",
+  "goal banner geometry and animation",
+  "loading screen animation",
+  "all hover/pressed/disabled button states",
+  "menu dim-fade rule by distance",
+  "focused card enlargement",
+  "dialog geometry",
+  "scoreboard/timer/score (absent)",
+  "exact font families",
+  "all animation timing and easing",
+  "screen transition white blocks: design element vs compression artifact",
+  "colour values for panels/tiles (camera-biased samples)"
+ ],
+ "reconstructed_not_extracted": [
+  "all 54 SVGs",
+  "menu highlight SVG",
+  "paint swatch gradients (sampled from AI sheet)"
+ ]
+}

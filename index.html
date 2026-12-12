@@ -8,13 +8,13 @@
 <body>
 <div id="app" class="app">
   <div class="ambient"></div>
-  <header class="topbar">
-    <div class="top-left"><button class="round-icon" id="partyBtn" title="Grupo">♧</button><button class="round-icon" id="searchBtn" title="Buscar">⌕</button><span class="status-dot"></span><span class="online-label">EN LÍNEA</span></div>
-    <div class="top-right"><button class="currency" id="creditsBtn">◈ <b>2.450</b></button><button class="round-icon" id="notifBtn">♢<i class="badge">2</i></button><button class="avatar" id="profileBtn">RL</button></div>
+  <header class="topbar" id="topbar">
+    <div class="top-left"><button class="round-icon" id="partyBtn" title="Grupo"><img src="assets-library/assets/svg/ui/icon_001_party.svg" alt=""></button><button class="round-icon" id="searchBtn" title="Buscar"><img src="assets-library/assets/svg/ui/icon_002_search.svg" alt=""></button><span class="status-dot"></span><span class="online-label">EN LÍNEA</span></div>
+    <div class="top-right"><button class="currency" id="creditsBtn"><img src="assets-library/assets/svg/ui/icon_003_currency.svg" alt=""> <b>2.450</b></button><button class="round-icon" id="notifBtn"><img src="assets-library/assets/svg/ui/icon_007_notif_badge.svg" alt=""><i class="badge">2</i></button><button class="avatar" id="profileBtn"><img src="assets-library/assets/svg/ui/icon_004_player_avatar.svg" alt=""></button></div>
   </header>
   <main id="screen" class="screen"></main>
   <footer class="footer"><span id="footerLeft">◉ &nbsp; MENÚ PRINCIPAL</span><span>ROCKET LEAGUE • UI RECREATION</span><span id="footerRight">ESC &nbsp; VOLVER</span></footer>
 </div>
-<div id="modalRoot"></div><div id="toastRoot" class="toast-root"></div>
+<div id="modalRoot"></div><div id="toastRoot" class="toast-root"></div><div class="boot-splash" id="bootSplash"><img src="assets-library/extra-reference-images/1000568051.webp" alt="Rocket League loading screen"><div class="boot-splash-label">CARGANDO</div></div>
 <script src="app.js"></script>
 </body></html>

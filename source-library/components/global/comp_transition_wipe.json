@@ -1,0 +1,19 @@
+{
+ "id": "comp_transition_wipe",
+ "name": "Screen transition wipe",
+ "category": "global",
+ "description": "Dark wave pattern + white blocks",
+ "source_references": [
+  "anim-00..34"
+ ],
+ "associated_assets": [],
+ "dimensions": "not_measured",
+ "styling": {},
+ "states": [
+  "anim_screen_transition_wipe"
+ ],
+ "animation_refs": 0.35,
+ "confidence": 0.4,
+ "status": "behaviour_documented_asset_missing",
+ "notes": ""
+}

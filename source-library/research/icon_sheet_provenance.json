@@ -1,0 +1,10 @@
+{
+ "icons stylesheets": {
+  "1797073464894.jpg": "HUD icons: boost ring, infinity, ball cam, R stick, D-pad, 6 action labels",
+  "1797073467286.jpg": "UI icons 001-008: party, search, currency, player avatar, chat, party add, notif badge, status",
+  "1797073470681.jpg": "Garage tab icons, L1/R1, filter, quick menu, checkmark, new indicator, F prompt, controller prompt",
+  "1797073473202.jpg": "Items & cosmetics: toppers (no topper, ghost, cake, sushi, pancakes, crown, halo, hat, library card, cap, keyboard) and trails (10)",
+  "1797073476876.jpg": "Edición pintada swatches (14) + L1/wheel/R1/checkmark"
+ },
+ "warning": "Sheets are AI-generated/reconstructed (Gemini/Nano Banana), JPG with baked checkerboard. They are NOT ground truth: each tile must be cross-checked against screenshots. Items such as sushi/pancakes/crown/trails are visible in the footage only at low resolution; tile art may be invented. Status for all: reconstructed_unverified until compared."
+}

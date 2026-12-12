@@ -1,0 +1,400 @@
+{
+ "comp_global_topbar_icon_cluster": {
+  "frames": [
+   "main-30",
+   "sele-13",
+   "root-47"
+  ],
+  "assets": [
+   "assets/svg/ui/icon_001_party.svg",
+   "assets/svg/ui/icon_002_search.svg",
+   "assets/svg/ui/icon_003_currency.svg"
+  ],
+  "spec_elements": [
+   "mm_topleft_icons",
+   "sel_topleft",
+   "gar_topleft"
+  ]
+ },
+ "comp_global_avatar_counter": {
+  "frames": [
+   "main-30",
+   "sele-13",
+   "root-47"
+  ],
+  "assets": [
+   "assets/svg/ui/icon_004_player_avatar.svg",
+   "assets/svg/ui/icon_008_status_indicator.svg"
+  ],
+  "spec_elements": [
+   "mm_topright_avatar",
+   "sel_topright",
+   "gar_topright"
+  ]
+ },
+ "comp_global_notif_badge": {
+  "frames": [
+   "AI sheet 1000568029 only"
+  ],
+  "assets": [
+   "assets/svg/ui/icon_007_notif_badge.svg"
+  ],
+  "spec_elements": []
+ },
+ "comp_global_chat_indicator": {
+  "frames": [
+   "main-30",
+   "sele-13"
+  ],
+  "assets": [
+   "assets/svg/ui/icon_005_chat_indicator.svg"
+  ],
+  "spec_elements": [
+   "mm_chat_prompt",
+   "sel_bottomright_prompt"
+  ]
+ },
+ "comp_global_button_prompts": {
+  "frames": [
+   "root-47",
+   "AI sheet 1000568030"
+  ],
+  "assets": [
+   "assets/svg/tabs/l1_button.svg",
+   "assets/svg/tabs/r1_button.svg",
+   "assets/svg/tabs/button_prompt_f.svg",
+   "assets/svg/tabs/controller_prompt.svg"
+  ],
+  "spec_elements": [
+   "gar_hint_l1",
+   "gar_hint_r1"
+  ]
+ },
+ "comp_global_checkmark_badge": {
+  "frames": [
+   "root-47"
+  ],
+  "assets": [
+   "assets/svg/tabs/checkmark_equipped.svg"
+  ],
+  "spec_elements": []
+ },
+ "comp_global_new_indicator": {
+  "frames": [
+   "root-47"
+  ],
+  "assets": [
+   "assets/svg/tabs/new_indicator.svg"
+  ],
+  "spec_elements": []
+ },
+ "comp_global_background_wave": {
+  "frames": [
+   "sele-13",
+   "anim-02"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "sel_background"
+  ]
+ },
+ "comp_global_save_indicator": {
+  "frames": [
+   "root-37"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_nav_main_menu_list": {
+  "frames": [
+   "main-00..52"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "mm_item_play",
+   "mm_item_garage",
+   "mm_item_training",
+   "mm_item_shop",
+   "mm_item_rocketpass"
+  ]
+ },
+ "comp_nav_menu_highlight": {
+  "frames": [
+   "main-30",
+   "main-34..36"
+  ],
+  "assets": [
+   "assets/svg/menu_highlight_selected.svg",
+   "assets/extracted/menu/menu_highlight_selected_PLAY_with_text.png"
+  ],
+  "spec_elements": [
+   "mm_highlight"
+  ]
+ },
+ "comp_nav_category_tabstrip": {
+  "frames": [
+   "root-47"
+  ],
+  "assets": [
+   "assets/svg/tabs/car_body.svg",
+   "assets/svg/tabs/decal_paint.svg",
+   "assets/svg/tabs/wheels.svg",
+   "assets/svg/tabs/topper.svg",
+   "assets/svg/tabs/antenna_boost.svg",
+   "assets/svg/tabs/trail.svg",
+   "assets/svg/tabs/goal_explosion.svg",
+   "assets/svg/tabs/engine_sound_anthem.svg",
+   "assets/svg/tabs/filter_search.svg",
+   "assets/svg/tabs/quick_menu.svg"
+  ],
+  "spec_elements": [
+   "gar_tabstrip",
+   "gar_hint_l1",
+   "gar_hint_r1",
+   "gar_filter_btn",
+   "gar_toggle_btn"
+  ]
+ },
+ "comp_menu_mode_selector": {
+  "frames": [
+   "sele-00..13"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "sel_card1",
+   "sel_card2",
+   "sel_card3",
+   "sel_background"
+  ]
+ },
+ "comp_card_mode": {
+  "frames": [
+   "sele-04..13"
+  ],
+  "assets": [
+   "assets/extracted/selector/card_unranked_2v2_focused.png",
+   "assets/extracted/selector/card_juego_libre.png",
+   "assets/extracted/selector/card_partido_personalizado.png"
+  ],
+  "spec_elements": [
+   "sel_card1",
+   "sel_card2",
+   "sel_card3",
+   "sel_title1",
+   "sel_title2",
+   "sel_title3"
+  ]
+ },
+ "comp_panel_item_info": {
+  "frames": [
+   "root-47",
+   "root-13..53"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "gar_info_panel"
+  ]
+ },
+ "comp_button_primary": {
+  "frames": [
+   "root-47"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "gar_btn_primary"
+  ]
+ },
+ "comp_button_secondary": {
+  "frames": [
+   "root-47"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "gar_btn_secondary"
+  ]
+ },
+ "comp_panel_banner_card": {
+  "frames": [
+   "root-03..11",
+   "match-33..35"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_hud_boost_ring": {
+  "frames": [
+   "match-00..35",
+   "AI sheet 1000568027"
+  ],
+  "assets": [
+   "assets/svg/hud/01_boost_ring.svg",
+   "assets/svg/hud/02_infinity_sym.svg",
+   "assets/svg/hud/03_boost_meter_full.svg"
+  ],
+  "spec_elements": [
+   "hud_boost"
+  ]
+ },
+ "comp_hud_ball_cam": {
+  "frames": [
+   "match-27",
+   "AI sheet 1000568027"
+  ],
+  "assets": [
+   "assets/svg/hud/04_ball_cam.svg"
+  ],
+  "spec_elements": [
+   "hud_ballcam_label"
+  ]
+ },
+ "comp_hud_r_stick": {
+  "frames": [
+   "AI sheet"
+  ],
+  "assets": [
+   "assets/svg/hud/05_r_stick.svg"
+  ],
+  "spec_elements": []
+ },
+ "comp_hud_dpad": {
+  "frames": [
+   "AI sheet"
+  ],
+  "assets": [
+   "assets/svg/hud/06_dpad_full.svg",
+   "assets/svg/hud/07_dpad_up.svg",
+   "assets/svg/hud/08_dpad_down.svg",
+   "assets/svg/hud/09_dpad_left.svg",
+   "assets/svg/hud/10_dpad_right.svg"
+  ],
+  "spec_elements": []
+ },
+ "comp_hud_action_prompts": {
+  "frames": [
+   "match-00..29"
+  ],
+  "assets": [
+   "assets/svg/hud/11_reset_kickoff.svg",
+   "assets/svg/hud/12_take_possession.svg",
+   "assets/svg/hud/13_start_dribble.svg",
+   "assets/svg/hud/14_pass_ball.svg",
+   "assets/svg/hud/15_launch_ball.svg",
+   "assets/svg/hud/16_defend_shot.svg"
+  ],
+  "spec_elements": [
+   "hud_prompts"
+  ]
+ },
+ "comp_notif_goal_scorer_banner": {
+  "frames": [
+   "match-06..11",
+   "match-18..22",
+   "match-30..31"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_garage_title": {
+  "frames": [
+   "root-13..53"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "gar_title"
+  ]
+ },
+ "comp_garage_item_grid": {
+  "frames": [
+   "root-47",
+   "root-28..35"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "gar_grid"
+  ]
+ },
+ "comp_inventory_item_tile": {
+  "frames": [
+   "root-47"
+  ],
+  "assets": [
+   "assets/extracted/keyed/items/"
+  ],
+  "spec_elements": [
+   "gar_tile_selected"
+  ]
+ },
+ "comp_garage_paint_swatch_grid": {
+  "frames": [
+   "root-18..25",
+   "root-36",
+   "root-37"
+  ],
+  "assets": [
+   "assets/svg/swatches/"
+  ],
+  "spec_elements": []
+ },
+ "comp_garage_preset_carousel": {
+  "frames": [
+   "root-00..02"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_garage_car_preview": {
+  "frames": [
+   "root-38",
+   "root-40",
+   "root-43",
+   "root-49"
+  ],
+  "assets": [],
+  "spec_elements": [
+   "gar_car_preview"
+  ]
+ },
+ "comp_mm_loading_screen": {
+  "frames": [
+   "sele-14..16"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_dialog_create_preset": {
+  "frames": [
+   "root-12"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_dialog_item_actions": {
+  "frames": [
+   "root-14"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_transition_wipe": {
+  "frames": [
+   "anim-00..34"
+  ],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_scoreboard_none": {
+  "frames": [],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_settings_none": {
+  "frames": [],
+  "assets": [],
+  "spec_elements": []
+ },
+ "comp_results_none": {
+  "frames": [],
+  "assets": [],
+  "spec_elements": []
+ }
+}
