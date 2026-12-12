@@ -1,0 +1,75 @@
+[
+ {
+  "frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143303_YouTube.png",
+  "out": "references_rectified/sele-15_rect.png",
+  "corners_src_px_TL_TR_BR_BL": [
+   [
+    392,
+    104
+   ],
+   [
+    2044,
+    136
+   ],
+   [
+    2040,
+    984
+   ],
+   [
+    410,
+    1180
+   ]
+  ],
+  "method": "manual estimate by eye on grid overlay, cv2 homography to 1920x1080",
+  "status": "estimated",
+  "accuracy": "corners +-10 px source; residual lens/keystone error visible; not valid for pixel measurements"
+ },
+ {
+  "frame": "Footage/main menu/Screenshot_20261211-134619_YouTube.png",
+  "out": "references_rectified/main-30_rect.png",
+  "corners_src_px_TL_TR_BR_BL": [
+   [
+    420,
+    8
+   ],
+   [
+    2350,
+    64
+   ],
+   [
+    2320,
+    1050
+   ],
+   [
+    432,
+    1200
+   ]
+  ],
+  "status": "estimated",
+  "accuracy": "top-left edge slightly cropped; menu text legible"
+ },
+ {
+  "frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "out": "references_rectified/sele-13_rect.png",
+  "corners_src_px_TL_TR_BR_BL": [
+   [
+    384,
+    116
+   ],
+   [
+    2110,
+    204
+   ],
+   [
+    2078,
+    1090
+   ],
+   [
+    386,
+    1200
+   ]
+  ],
+  "status": "estimated",
+  "accuracy": "bottom corners extrapolated (cut by frame); residual keystone visible"
+ }
+]

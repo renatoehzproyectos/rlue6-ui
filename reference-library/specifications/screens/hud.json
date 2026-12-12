@@ -1,0 +1,92 @@
+{
+ "id": "screen_hud",
+ "name": "Gameplay HUD (dev build)",
+ "reference_resolution": {
+  "width": 1920,
+  "height": 1080
+ },
+ "source_frame": "Footage/match/Screenshot_20261211-143330_YouTube (1).png",
+ "rectified_frame": "references_rectified/match-27_rect.png",
+ "measurement_method": "boxes placed by eye on a manually rectified frame of a filmed monitor; error likely +-15-30 px; NOT pixel-accurate",
+ "elements": [
+  {
+   "id": "hud_boost",
+   "name": "Boost ring with infinity symbol (bottom-right)",
+   "bounds": {
+    "x": 1609,
+    "y": 732,
+    "width": 251,
+    "height": 257
+   },
+   "normalized_bounds": {
+    "x": 0.838,
+    "y": 0.6778,
+    "width": 0.1307,
+    "height": 0.238
+   },
+   "z_index": 20,
+   "status": "estimated",
+   "confidence": 0.45,
+   "asset": "assets/svg/hud/03_boost_meter_full.svg"
+  },
+  {
+   "id": "hud_ballcam_label",
+   "name": "Ball cam label + icon under ring",
+   "bounds": {
+    "x": 1698,
+    "y": 1002,
+    "width": 171,
+    "height": 29
+   },
+   "normalized_bounds": {
+    "x": 0.8844,
+    "y": 0.9278,
+    "width": 0.0891,
+    "height": 0.0269
+   },
+   "z_index": 20,
+   "status": "estimated",
+   "confidence": 0.3
+  },
+  {
+   "id": "hud_prompts",
+   "name": "Action prompt list (6 rows) bottom-left",
+   "bounds": {
+    "x": 53,
+    "y": 798,
+    "width": 191,
+    "height": 251
+   },
+   "normalized_bounds": {
+    "x": 0.0276,
+    "y": 0.7389,
+    "width": 0.0995,
+    "height": 0.2324
+   },
+   "z_index": 20,
+   "status": "estimated",
+   "confidence": 0.4,
+   "asset": "assets/svg/hud/11_reset_kickoff.svg ... 16_defend_shot.svg"
+  },
+  {
+   "id": "hud_scene",
+   "name": "3D game view",
+   "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+   },
+   "normalized_bounds": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 1.0,
+    "height": 1.0
+   },
+   "z_index": 0,
+   "status": "estimated",
+   "confidence": 0.6
+  }
+ ],
+ "notes": "No scoreboard, timer or score visible in the sampled HUD frame; boost shows infinity (unlimited boost) - dev/test build. Ring diameter ~245 px at 1080p; centre ~ (0.90W, 0.80H), estimated."
+}

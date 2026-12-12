@@ -1,0 +1,602 @@
+[
+ {
+  "id": "asset_no_topper",
+  "name": "no_topper",
+  "path": "assets/extracted/tiles/items/no_topper.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   35,
+   134,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_ghost",
+  "name": "ghost",
+  "path": "assets/extracted/tiles/items/ghost.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   250,
+   134,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_birthday_cake",
+  "name": "birthday_cake",
+  "path": "assets/extracted/tiles/items/birthday_cake.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   465,
+   134,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_sushi",
+  "name": "sushi",
+  "path": "assets/extracted/tiles/items/sushi.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   681,
+   134,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_pancakes",
+  "name": "pancakes",
+  "path": "assets/extracted/tiles/items/pancakes.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   896,
+   134,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_crown",
+  "name": "crown",
+  "path": "assets/extracted/tiles/items/crown.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   1111,
+   134,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_halo",
+  "name": "halo",
+  "path": "assets/extracted/tiles/items/halo.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   35,
+   274,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_hat",
+  "name": "hat",
+  "path": "assets/extracted/tiles/items/hat.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   250,
+   274,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_library_card",
+  "name": "library_card",
+  "path": "assets/extracted/tiles/items/library_card.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   465,
+   274,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_cap_hat",
+  "name": "cap_hat",
+  "path": "assets/extracted/tiles/items/cap_hat.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   681,
+   274,
+   197,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_keyboard",
+  "name": "keyboard",
+  "path": "assets/extracted/tiles/items/keyboard.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   896,
+   274,
+   197,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_classic",
+  "name": "trail_classic",
+  "path": "assets/extracted/tiles/items/trail_classic.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   35,
+   472,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_red",
+  "name": "trail_red",
+  "path": "assets/extracted/tiles/items/trail_red.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   250,
+   472,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_blue",
+  "name": "trail_blue",
+  "path": "assets/extracted/tiles/items/trail_blue.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   465,
+   472,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_cyan",
+  "name": "trail_cyan",
+  "path": "assets/extracted/tiles/items/trail_cyan.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   681,
+   472,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_orange",
+  "name": "trail_orange",
+  "path": "assets/extracted/tiles/items/trail_orange.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   896,
+   473,
+   197,
+   105
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_yellow",
+  "name": "trail_yellow",
+  "path": "assets/extracted/tiles/items/trail_yellow.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   1111,
+   473,
+   198,
+   105
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_purple_pink",
+  "name": "trail_purple_pink",
+  "path": "assets/extracted/tiles/items/trail_purple_pink.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   35,
+   613,
+   198,
+   105
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_white",
+  "name": "trail_white",
+  "path": "assets/extracted/tiles/items/trail_white.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   250,
+   612,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_green",
+  "name": "trail_green",
+  "path": "assets/extracted/tiles/items/trail_green.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   465,
+   613,
+   198,
+   105
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_trail_patterned_chain",
+  "name": "trail_patterned_chain",
+  "path": "assets/extracted/tiles/items/trail_patterned_chain.png",
+  "source": "icons stylesheets/1797073473202.jpg",
+  "source_bbox_xywh": [
+   681,
+   613,
+   198,
+   106
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_crimson",
+  "name": "swatch_crimson",
+  "path": "assets/extracted/tiles/swatches/swatch_crimson.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   491,
+   159,
+   140,
+   141
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_orange",
+  "name": "swatch_orange",
+  "path": "assets/extracted/tiles/swatches/swatch_orange.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   934,
+   159,
+   142,
+   142
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_purple",
+  "name": "swatch_purple",
+  "path": "assets/extracted/tiles/swatches/swatch_purple.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   1157,
+   159,
+   140,
+   141
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_sienna",
+  "name": "swatch_sienna",
+  "path": "assets/extracted/tiles/swatches/swatch_sienna.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   270,
+   160,
+   139,
+   139
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_sky_blue",
+  "name": "swatch_sky_blue",
+  "path": "assets/extracted/tiles/swatches/swatch_sky_blue.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   47,
+   366,
+   141,
+   141
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_cobalt",
+  "name": "swatch_cobalt",
+  "path": "assets/extracted/tiles/swatches/swatch_cobalt.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   491,
+   366,
+   140,
+   141
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_forest_green",
+  "name": "swatch_forest_green",
+  "path": "assets/extracted/tiles/swatches/swatch_forest_green.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   713,
+   366,
+   140,
+   140
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_lime",
+  "name": "swatch_lime",
+  "path": "assets/extracted/tiles/swatches/swatch_lime.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   934,
+   366,
+   142,
+   141
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_pink",
+  "name": "swatch_pink",
+  "path": "assets/extracted/tiles/swatches/swatch_pink.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   1157,
+   366,
+   140,
+   140
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_black_selected",
+  "name": "swatch_black_selected",
+  "path": "assets/extracted/tiles/swatches/swatch_black_selected.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   268,
+   370,
+   140,
+   133
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_swatch_saffron",
+  "name": "swatch_saffron",
+  "path": "assets/extracted/tiles/swatches/swatch_saffron.png",
+  "source": "icons stylesheets/1797073476876.jpg",
+  "source_bbox_xywh": [
+   46,
+   573,
+   142,
+   141
+  ],
+  "has_real_alpha": true,
+  "alpha_note": "alpha only on rounded corners; interior opaque as in source",
+  "status": "extracted_from_AI_generated_sheet",
+  "verified_against_footage": false,
+  "confidence": 0.4
+ },
+ {
+  "id": "asset_menu_highlight_selected_png",
+  "path": "assets/extracted/menu/menu_highlight_selected_PLAY_with_text.png",
+  "source": "main menu/Screenshot_20261211-134619_YouTube.png (rectified)",
+  "has_real_alpha": true,
+  "status": "extracted_from_footage_estimated_geometry",
+  "confidence": 0.5,
+  "note": "contains baked PLAY text"
+ },
+ {
+  "id": "asset_menu_highlight_selected_svg",
+  "path": "assets/svg/menu_highlight_selected.svg",
+  "status": "reconstructed",
+  "confidence": 0.5,
+  "note": "text removed, halftone approximated"
+ },
+ {
+  "id": "ref_card_unranked_2v2_focused",
+  "path": "assets/extracted/selector/card_unranked_2v2_focused.png",
+  "source": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "has_real_alpha": false,
+  "status": "reference_crop_estimated",
+  "confidence": 0.35
+ },
+ {
+  "id": "ref_card_juego_libre",
+  "path": "assets/extracted/selector/card_juego_libre.png",
+  "source": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "has_real_alpha": false,
+  "status": "reference_crop_estimated",
+  "confidence": 0.35
+ },
+ {
+  "id": "ref_card_partido_personalizado",
+  "path": "assets/extracted/selector/card_partido_personalizado.png",
+  "source": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "has_real_alpha": false,
+  "status": "reference_crop_estimated",
+  "confidence": 0.35
+ },
+ {
+  "id": "ref_topbar_left_icon_cluster",
+  "path": "assets/extracted/selector/topbar_left_icon_cluster.png",
+  "source": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "has_real_alpha": false,
+  "status": "reference_crop_estimated",
+  "confidence": 0.35
+ },
+ {
+  "id": "ref_topbar_right_avatar_currency",
+  "path": "assets/extracted/selector/topbar_right_avatar_currency.png",
+  "source": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "has_real_alpha": false,
+  "status": "reference_crop_estimated",
+  "confidence": 0.35
+ }
+]

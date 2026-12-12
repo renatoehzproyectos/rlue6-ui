@@ -1,0 +1,29 @@
+{
+ "id": "menu_item_highlight_selected",
+ "frame": "Footage/main menu/Screenshot_20261211-134619_YouTube.png",
+ "rectified": "references_rectified/main-30_rect.png",
+ "reference_resolution": {
+  "width": 1920,
+  "height": 1080
+ },
+ "bounds": {
+  "x": 42,
+  "y": 291,
+  "width": 437,
+  "height": 111
+ },
+ "normalized_bounds": {
+  "x": 0.0219,
+  "y": 0.2694,
+  "width": 0.2276,
+  "height": 0.1028
+ },
+ "colors_sampled_rgb": [
+  249,
+  89,
+  5
+ ],
+ "status": "estimated",
+ "confidence": 0.5,
+ "notes": "Segmented by colour on a manually-rectified filmed-monitor frame. Includes dark 'PLAY' text (baked); text must be removed for reuse. Halftone dot texture visible at right end."
+}

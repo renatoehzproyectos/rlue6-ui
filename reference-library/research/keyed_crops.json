@@ -1,0 +1,1522 @@
+[
+ {
+  "path": "assets/extracted/keyed/hud_v1/01_boost_ring.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   3,
+   3,
+   330,
+   346
+  ],
+  "size": [
+   274,
+   273
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/02_infinity_sym.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   339,
+   3,
+   330,
+   346
+  ],
+  "size": [
+   178,
+   177
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/03_boost_meter_full.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   675,
+   3,
+   330,
+   346
+  ],
+  "size": [
+   239,
+   286
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/04_ball_cam.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   1011,
+   3,
+   330,
+   346
+  ],
+  "size": [
+   95,
+   100
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/05_r_stick.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   3,
+   381,
+   218,
+   192
+  ],
+  "size": [
+   92,
+   101
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/06_dpad_full.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   227,
+   381,
+   218,
+   192
+  ],
+  "size": [
+   130,
+   129
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/07_dpad_up.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   451,
+   381,
+   218,
+   192
+  ],
+  "size": [
+   130,
+   129
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/08_dpad_down.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   675,
+   381,
+   218,
+   192
+  ],
+  "size": [
+   130,
+   129
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/09_dpad_left.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   899,
+   381,
+   218,
+   192
+  ],
+  "size": [
+   130,
+   129
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/10_dpad_right.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   1123,
+   381,
+   218,
+   192
+  ],
+  "size": [
+   130,
+   129
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/11_reset_kickoff.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   3,
+   605,
+   218,
+   122
+  ],
+  "size": [
+   165,
+   38
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/12_take_possession.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   227,
+   605,
+   218,
+   122
+  ],
+  "size": [
+   193,
+   36
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/13_start_dribble.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   451,
+   605,
+   218,
+   122
+  ],
+  "size": [
+   158,
+   36
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/14_pass_ball.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   675,
+   605,
+   218,
+   122
+  ],
+  "size": [
+   124,
+   37
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/15_launch_ball.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   899,
+   605,
+   218,
+   122
+  ],
+  "size": [
+   147,
+   36
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v1/16_defend_shot.png",
+  "source": "100056827.jpg",
+  "source_cell_xywh": [
+   1123,
+   605,
+   218,
+   122
+  ],
+  "size": [
+   154,
+   37
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/01_boost_ring.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   3,
+   29,
+   330,
+   304
+  ],
+  "size": [
+   243,
+   250
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/02_infinity_sym.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   339,
+   29,
+   330,
+   304
+  ],
+  "size": [
+   182,
+   181
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/03_boost_meter_full.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   675,
+   29,
+   330,
+   304
+  ],
+  "size": [
+   236,
+   277
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/04_ball_cam.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   1011,
+   29,
+   330,
+   304
+  ],
+  "size": [
+   84,
+   107
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/05_r_stick.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   3,
+   365,
+   218,
+   178
+  ],
+  "size": [
+   126,
+   127
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/06_dpad_full.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   227,
+   365,
+   218,
+   178
+  ],
+  "size": [
+   144,
+   143
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/07_dpad_up.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   451,
+   365,
+   218,
+   178
+  ],
+  "size": [
+   144,
+   143
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/08_dpad_down.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   675,
+   365,
+   218,
+   178
+  ],
+  "size": [
+   144,
+   143
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/09_dpad_left.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   899,
+   365,
+   218,
+   178
+  ],
+  "size": [
+   144,
+   143
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/10_dpad_right.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   1123,
+   365,
+   218,
+   178
+  ],
+  "size": [
+   144,
+   143
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/11_reset_kickoff.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   3,
+   575,
+   218,
+   178
+  ],
+  "size": [
+   159,
+   37
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/12_take_possession.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   227,
+   575,
+   218,
+   178
+  ],
+  "size": [
+   183,
+   37
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/13_start_dribble.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   451,
+   575,
+   218,
+   178
+  ],
+  "size": [
+   154,
+   37
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/14_pass_ball.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   675,
+   575,
+   218,
+   178
+  ],
+  "size": [
+   121,
+   36
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/15_launch_ball.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   899,
+   575,
+   218,
+   178
+  ],
+  "size": [
+   144,
+   36
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/hud_v2/16_defend_shot.png",
+  "source": "100056828.jpg",
+  "source_cell_xywh": [
+   1123,
+   575,
+   218,
+   178
+  ],
+  "size": [
+   149,
+   37
+  ],
+  "note": "neutral-matte key; semi-transparency estimated",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_001_party.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   40,
+   55,
+   255,
+   280
+  ],
+  "size": [
+   216,
+   211
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_002_search.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   378,
+   55,
+   252,
+   280
+  ],
+  "size": [
+   216,
+   211
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_003_currency.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   714,
+   55,
+   252,
+   280
+  ],
+  "size": [
+   216,
+   214
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_004_player_avatar.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   1050,
+   55,
+   252,
+   280
+  ],
+  "size": [
+   227,
+   217
+  ],
+  "note": "neutral-matte key; green parts of icon (status dots) are partly keyed out",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_005_chat_indicator.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   40,
+   420,
+   255,
+   265
+  ],
+  "size": [
+   249,
+   96
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_006_party_add.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   378,
+   420,
+   252,
+   265
+  ],
+  "size": [
+   90,
+   73
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_007_notif_badge.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   714,
+   420,
+   252,
+   265
+  ],
+  "size": [
+   112,
+   113
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/ui_icons/icon_008_status_indicator.png",
+  "source": "100056829.jpg",
+  "source_cell_xywh": [
+   1050,
+   420,
+   252,
+   265
+  ],
+  "size": [
+   106,
+   105
+  ],
+  "note": "neutral-matte key; green parts of icon (status dots) are partly keyed out",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/car_body.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   28,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   134,
+   134
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/decal_paint.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   192,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   105,
+   106
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/wheels.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   355,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   118,
+   119
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/topper.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   519,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   119,
+   84
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/antenna_boost.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   682,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   88,
+   121
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/trail.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   846,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   119,
+   110
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/goal_explosion.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   1009,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   120,
+   121
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/engine_sound_anthem.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   1173,
+   84,
+   142,
+   142
+  ],
+  "size": [
+   115,
+   101
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/l1_button.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   28,
+   307,
+   142,
+   142
+  ],
+  "size": [
+   95,
+   73
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/r1_button.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   192,
+   307,
+   142,
+   142
+  ],
+  "size": [
+   95,
+   73
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/filter_search.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   355,
+   307,
+   142,
+   142
+  ],
+  "size": [
+   110,
+   76
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/quick_menu.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   519,
+   307,
+   142,
+   142
+  ],
+  "size": [
+   111,
+   65
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/checkmark_equipped.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   28,
+   530,
+   142,
+   142
+  ],
+  "size": [
+   81,
+   81
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/new_indicator.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   192,
+   530,
+   142,
+   142
+  ],
+  "size": [
+   41,
+   41
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/button_prompt_f.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   355,
+   530,
+   142,
+   142
+  ],
+  "size": [
+   65,
+   66
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/tab_icons/controller_prompt.png",
+  "source": "100056830.jpg",
+  "source_cell_xywh": [
+   519,
+   530,
+   142,
+   142
+  ],
+  "size": [
+   65,
+   65
+  ],
+  "note": "neutral-matte key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/no_topper.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   23,
+   130,
+   211,
+   133
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/ghost.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   240,
+   130,
+   211,
+   133
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/birthday_cake.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   457,
+   130,
+   212,
+   133
+  ],
+  "size": [
+   210,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/sushi.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   675,
+   130,
+   211,
+   133
+  ],
+  "size": [
+   210,
+   133
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/pancakes.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   892,
+   130,
+   212,
+   133
+  ],
+  "size": [
+   212,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/crown.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   1109,
+   130,
+   212,
+   133
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/halo.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   23,
+   270,
+   211,
+   132
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/hat.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   240,
+   270,
+   211,
+   132
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/library_card.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   457,
+   270,
+   212,
+   133
+  ],
+  "size": [
+   210,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/cap_hat.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   675,
+   270,
+   212,
+   132
+  ],
+  "size": [
+   210,
+   133
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/keyboard.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   892,
+   270,
+   212,
+   133
+  ],
+  "size": [
+   212,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_classic.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   23,
+   459,
+   211,
+   133
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_red.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   240,
+   459,
+   211,
+   133
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_blue.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   457,
+   459,
+   212,
+   133
+  ],
+  "size": [
+   210,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_cyan.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   675,
+   459,
+   212,
+   133
+  ],
+  "size": [
+   211,
+   131
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_orange.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   892,
+   459,
+   212,
+   133
+  ],
+  "size": [
+   212,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_yellow.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   1109,
+   459,
+   212,
+   133
+  ],
+  "size": [
+   211,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_purple_pink.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   23,
+   599,
+   211,
+   133
+  ],
+  "size": [
+   211,
+   133
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_white.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   240,
+   599,
+   211,
+   133
+  ],
+  "size": [
+   211,
+   131
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_green.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   457,
+   599,
+   212,
+   133
+  ],
+  "size": [
+   210,
+   132
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/items/trail_patterned_chain.png",
+  "source": "1000568031.jpg",
+  "source_cell_xywh": [
+   675,
+   599,
+   212,
+   133
+  ],
+  "size": [
+   210,
+   133
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_none.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   66,
+   152,
+   147,
+   172
+  ],
+  "size": [
+   145,
+   170
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_sienna.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   259,
+   152,
+   187,
+   172
+  ],
+  "size": [
+   187,
+   172
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_crimson.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   492,
+   152,
+   147,
+   172
+  ],
+  "size": [
+   147,
+   172
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_grey.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   705,
+   152,
+   147,
+   172
+  ],
+  "size": [
+   145,
+   172
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_orange.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   918,
+   152,
+   147,
+   149
+  ],
+  "size": [
+   146,
+   148
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_purple.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   1130,
+   151,
+   149,
+   173
+  ],
+  "size": [
+   147,
+   172
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_sky_blue.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   65,
+   352,
+   148,
+   172
+  ],
+  "size": [
+   147,
+   172
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_black_selected.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   252,
+   343,
+   200,
+   183
+  ],
+  "size": [
+   200,
+   183
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_cobalt.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   492,
+   351,
+   147,
+   173
+  ],
+  "size": [
+   147,
+   172
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_forest_green.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   706,
+   353,
+   145,
+   146
+  ],
+  "size": [
+   145,
+   146
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_lime.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   919,
+   352,
+   145,
+   148
+  ],
+  "size": [
+   145,
+   146
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_pink.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   1131,
+   351,
+   147,
+   173
+  ],
+  "size": [
+   147,
+   172
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_saffron.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   66,
+   552,
+   147,
+   148
+  ],
+  "size": [
+   145,
+   148
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/swatch_titanium_white.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   279,
+   552,
+   147,
+   148
+  ],
+  "size": [
+   146,
+   148
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/l1_button.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   518,
+   592,
+   94,
+   69
+  ],
+  "size": [
+   93,
+   68
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/painted_wheel_icon.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   736,
+   583,
+   85,
+   86
+  ],
+  "size": [
+   85,
+   85
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/r1_button.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   944,
+   593,
+   94,
+   68
+  ],
+  "size": [
+   93,
+   68
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ },
+ {
+  "path": "assets/extracted/keyed/swatches/checkmark.png",
+  "source": "1000568032.jpg",
+  "source_cell_xywh": [
+   1168,
+   589,
+   73,
+   73
+  ],
+  "size": [
+   72,
+   72
+  ],
+  "note": "distance key",
+  "status": "keyed_from_AI_green_sheet_unverified_vs_game"
+ }
+]

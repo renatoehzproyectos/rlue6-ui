@@ -1,0 +1,185 @@
+{
+ "note": "Font families could NOT be identified from filmed, compressed frames. Entries give visual class and open-source look-alikes as stand-ins; sizes are derived from estimated glyph-box heights (cap height ~0.7 em) and carry large error.",
+ "styles": [
+  {
+   "id": "type_menu_item",
+   "used_in": [
+    "mm_item_*"
+   ],
+   "visual_class": "heavy condensed italic sans, uppercase, slanted ~10-12 deg, soft outer shadow on dim items",
+   "similar_open_fonts": [
+    "Barlow Condensed ExtraBold Italic",
+    "Oswald Bold Italic",
+    "Rajdhani Bold"
+   ],
+   "cap_height_px_1080": 59,
+   "font_size_px_range": [
+    70,
+    90
+   ],
+   "colors": {
+    "selected": "dark (~#2a2a2a) on orange",
+    "adjacent": "white",
+    "dim": "white at reduced opacity (fades with distance - unverified)"
+   },
+   "letter_spacing": "tight (unmeasured)",
+   "text_transform": "uppercase",
+   "alignment": "left",
+   "dynamic": false,
+   "confidence": 0.3,
+   "status": "estimated"
+  },
+  {
+   "id": "type_selector_card_title",
+   "used_in": [
+    "sel_title1..3"
+   ],
+   "visual_class": "extra-heavy condensed sans, uppercase, white with dark soft shadow/outline",
+   "similar_open_fonts": [
+    "Anton",
+    "Bebas Neue",
+    "Barlow Condensed Black"
+   ],
+   "cap_height_px_1080": 55,
+   "font_size_px_range": [
+    60,
+    80
+   ],
+   "note": "card 3 title (PARTIDO PERSONALIZADO) rendered visibly smaller/narrower: probable auto-fit for long text",
+   "alignment": "center",
+   "text_transform": "uppercase",
+   "dynamic": true,
+   "confidence": 0.3,
+   "status": "estimated"
+  },
+  {
+   "id": "type_garage_category_title",
+   "used_in": [
+    "gar_title"
+   ],
+   "visual_class": "bold condensed sans, uppercase, white",
+   "similar_open_fonts": [
+    "Barlow Condensed Bold",
+    "DIN Condensed Bold"
+   ],
+   "cap_height_px_1080": 51,
+   "font_size_px_range": [
+    62,
+    78
+   ],
+   "alignment": "left",
+   "text_transform": "uppercase",
+   "dynamic": true,
+   "confidence": 0.3,
+   "status": "estimated"
+  },
+  {
+   "id": "type_panel_item_name",
+   "used_in": [
+    "gar_info_panel title (CLÁSICO)"
+   ],
+   "visual_class": "bold condensed sans uppercase",
+   "similar_open_fonts": [
+    "Barlow Condensed Bold"
+   ],
+   "cap_height_px_1080": 33,
+   "font_size_px_range": [
+    38,
+    48
+   ],
+   "dynamic": true,
+   "confidence": 0.25,
+   "status": "estimated"
+  },
+  {
+   "id": "type_panel_item_desc",
+   "used_in": [
+    "gar_info_panel subtitle"
+   ],
+   "visual_class": "regular/medium humanist sans, sentence case, white",
+   "similar_open_fonts": [
+    "Inter",
+    "Roboto"
+   ],
+   "font_size_px_range": [
+    20,
+    26
+   ],
+   "dynamic": true,
+   "confidence": 0.2,
+   "status": "estimated"
+  },
+  {
+   "id": "type_button_label",
+   "used_in": [
+    "gar_btn_primary",
+    "gar_btn_secondary"
+   ],
+   "visual_class": "bold condensed sans uppercase; white on blue (primary), dark grey on white (secondary)",
+   "similar_open_fonts": [
+    "Barlow Condensed SemiBold"
+   ],
+   "cap_height_px_1080": 22,
+   "font_size_px_range": [
+    26,
+    34
+   ],
+   "dynamic": true,
+   "confidence": 0.25,
+   "status": "estimated"
+  },
+  {
+   "id": "type_hud_prompt",
+   "used_in": [
+    "hud_prompts"
+   ],
+   "visual_class": "medium rounded/grotesque sans, Title Case, white with soft dark shadow",
+   "similar_open_fonts": [
+    "Inter Medium",
+    "Roboto Medium"
+   ],
+   "font_size_px_range": [
+    22,
+    28
+   ],
+   "cap_height_px_1080": 17,
+   "dynamic": true,
+   "confidence": 0.3,
+   "status": "estimated",
+   "note": "sheet-based SVGs use 22 px Inter as stand-in"
+  },
+  {
+   "id": "type_hud_label_ballcam",
+   "used_in": [
+    "hud_ballcam_label"
+   ],
+   "visual_class": "bold condensed uppercase (per AI sheet 04_ball_cam); too small to verify in footage",
+   "similar_open_fonts": [
+    "Barlow Condensed Bold"
+   ],
+   "confidence": 0.2,
+   "status": "unverified"
+  },
+  {
+   "id": "type_subtitle_overlay",
+   "used_in": [
+    "YouTube captions"
+   ],
+   "note": "NOT game UI; exclude",
+   "status": "excluded"
+  }
+ ],
+ "dynamic_text_regions": [
+  "menu item labels (localized EN/ES)",
+  "selector card titles",
+  "garage category title",
+  "item name/description",
+  "player name on banner",
+  "scorer banner text",
+  "pro-tip text on loading screen",
+  "preset names",
+  "dialog fields"
+ ],
+ "localization_evidence": "Menu and garage appear in English and Spanish (JUGAR/GARAJE/ENTRENAMIENTO vs PLAY/GARAGE/TRAINING); SHOP and ROCKET PASS remain untranslated.",
+ "number_formatting": "not observed (no scoreboard/timer/boost number visible)"
+}

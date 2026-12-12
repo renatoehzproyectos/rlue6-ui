@@ -1,0 +1,103 @@
+{
+ "note": "Interactions are those demonstrated by sequences of frames; no behaviour is inferred beyond that.",
+ "items": [
+  {
+   "id": "ix_menu_selection",
+   "desc": "Selection moves between menu items; highlight re-targets (PLAY<->GARAGE). Mouse cursor visible.",
+   "evidence": [
+    "main-09..11",
+    "main-12..16",
+    "main-29..35"
+   ],
+   "confidence": 0.6
+  },
+  {
+   "id": "ix_menu_localization",
+   "desc": "Menu appears in Spanish after language change.",
+   "evidence": [
+    "main-37..52"
+   ],
+   "confidence": 0.6
+  },
+  {
+   "id": "ix_selector_focus",
+   "desc": "Focus moves across the 3 cards (orange border follows).",
+   "evidence": [
+    "sele-04..11"
+   ],
+   "confidence": 0.6
+  },
+  {
+   "id": "ix_menu_to_selector",
+   "desc": "PLAY leads to mode selector (cards loading in).",
+   "evidence": [
+    "sele-00..03"
+   ],
+   "confidence": 0.3,
+   "note": "no frame shows the click; order inferred from timestamps"
+  },
+  {
+   "id": "ix_garage_category_switch",
+   "desc": "Switching tab changes title (CARROCER\u00cdA, RUEDAS, ADORNO, ANTENA, RASTRO, POTENCIADOR, HIMNO, EXPLOSI\u00d3N DE GOL) and grid content.",
+   "evidence": [
+    "root-13..53"
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "ix_garage_item_preview",
+   "desc": "Focusing an item updates the 3D car preview (red wheels, ghost topper, trail/boost effects).",
+   "evidence": [
+    "root-38",
+    "root-40",
+    "root-43",
+    "root-49"
+   ],
+   "confidence": 0.7
+  },
+  {
+   "id": "ix_item_actions_dialog",
+   "desc": "ACCIONES DE OBJETO opens a modal.",
+   "evidence": [
+    "root-14"
+   ],
+   "confidence": 0.5
+  },
+  {
+   "id": "ix_create_preset",
+   "desc": "CREAR PREDEFINIDO modal with name field and CANCELAR/CONFIRMAR.",
+   "evidence": [
+    "root-12"
+   ],
+   "confidence": 0.5
+  },
+  {
+   "id": "ix_paint_pick",
+   "desc": "Colour swatches selected; SAVING... indicator appears after change.",
+   "evidence": [
+    "root-24..25",
+    "root-36",
+    "root-37"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "id": "ix_banner_slot_focus",
+   "desc": "Focus moves among three slot buttons under banner.",
+   "evidence": [
+    "root-04..11"
+   ],
+   "confidence": 0.5
+  },
+  {
+   "id": "ix_scroll",
+   "desc": "Scrolling of grids",
+   "status": "not observed"
+  },
+  {
+   "id": "ix_matchmaking_party",
+   "desc": "Party/queue interactions",
+   "status": "not observed"
+  }
+ ]
+}

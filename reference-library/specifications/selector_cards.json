@@ -1,0 +1,122 @@
+[
+ {
+  "id": "card_unranked_2v2_focused",
+  "frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "rectified": "references_rectified/sele-13_rect.png",
+  "reference_resolution": {
+   "width": 1920,
+   "height": 1080
+  },
+  "bounds": {
+   "x": 270,
+   "y": 237,
+   "width": 501,
+   "height": 679
+  },
+  "normalized_bounds": {
+   "x": 0.1406,
+   "y": 0.2194,
+   "width": 0.2609,
+   "height": 0.6287
+  },
+  "status": "estimated",
+  "confidence": 0.35,
+  "notes": "Box placed by eye on a manually rectified filmed-monitor frame (bottom corners extrapolated: frame cut off). Crop includes baked title text and photo-degraded artwork; usable as reference only, NOT as final asset."
+ },
+ {
+  "id": "card_juego_libre",
+  "frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "rectified": "references_rectified/sele-13_rect.png",
+  "reference_resolution": {
+   "width": 1920,
+   "height": 1080
+  },
+  "bounds": {
+   "x": 791,
+   "y": 247,
+   "width": 455,
+   "height": 637
+  },
+  "normalized_bounds": {
+   "x": 0.412,
+   "y": 0.2287,
+   "width": 0.237,
+   "height": 0.5898
+  },
+  "status": "estimated",
+  "confidence": 0.35,
+  "notes": "Box placed by eye on a manually rectified filmed-monitor frame (bottom corners extrapolated: frame cut off). Crop includes baked title text and photo-degraded artwork; usable as reference only, NOT as final asset."
+ },
+ {
+  "id": "card_partido_personalizado",
+  "frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "rectified": "references_rectified/sele-13_rect.png",
+  "reference_resolution": {
+   "width": 1920,
+   "height": 1080
+  },
+  "bounds": {
+   "x": 1270,
+   "y": 244,
+   "width": 422,
+   "height": 620
+  },
+  "normalized_bounds": {
+   "x": 0.6615,
+   "y": 0.2259,
+   "width": 0.2198,
+   "height": 0.5741
+  },
+  "status": "estimated",
+  "confidence": 0.35,
+  "notes": "Box placed by eye on a manually rectified filmed-monitor frame (bottom corners extrapolated: frame cut off). Crop includes baked title text and photo-degraded artwork; usable as reference only, NOT as final asset."
+ },
+ {
+  "id": "topbar_left_icon_cluster",
+  "frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "rectified": "references_rectified/sele-13_rect.png",
+  "reference_resolution": {
+   "width": 1920,
+   "height": 1080
+  },
+  "bounds": {
+   "x": 92,
+   "y": 40,
+   "width": 172,
+   "height": 56
+  },
+  "normalized_bounds": {
+   "x": 0.0479,
+   "y": 0.037,
+   "width": 0.0896,
+   "height": 0.0519
+  },
+  "status": "estimated",
+  "confidence": 0.35,
+  "notes": "Box placed by eye on a manually rectified filmed-monitor frame (bottom corners extrapolated: frame cut off). Crop includes baked title text and photo-degraded artwork; usable as reference only, NOT as final asset."
+ },
+ {
+  "id": "topbar_right_avatar_currency",
+  "frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+  "rectified": "references_rectified/sele-13_rect.png",
+  "reference_resolution": {
+   "width": 1920,
+   "height": 1080
+  },
+  "bounds": {
+   "x": 1754,
+   "y": 46,
+   "width": 99,
+   "height": 66
+  },
+  "normalized_bounds": {
+   "x": 0.9135,
+   "y": 0.0426,
+   "width": 0.0516,
+   "height": 0.0611
+  },
+  "status": "estimated",
+  "confidence": 0.35,
+  "notes": "Box placed by eye on a manually rectified filmed-monitor frame (bottom corners extrapolated: frame cut off). Crop includes baked title text and photo-degraded artwork; usable as reference only, NOT as final asset."
+ }
+]

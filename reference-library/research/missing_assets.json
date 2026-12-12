@@ -1,0 +1,19 @@
+{
+ "icon_sheets_1_3_HUD_and_UI_icons": "RESOLVED: green-screen sheets keyed (assets/extracted/keyed) + SVG reconstructions (assets/svg)",
+ "swatches_missing": "RESOLVED: all 14 swatches from green sheet",
+ "not_started": [
+  "garage panels / item grid frames / right info panel",
+  "tab strip from footage",
+  "HUD banner (goal scorer) & boost ring from footage",
+  "loading screen elements (chevrons, logo)",
+  "dialogs (CREAR PREDEFINIDO / ACCIONES DE OBJETO)",
+  "remaining ~192 frames unrectified"
+ ],
+ "svg_known_gaps": [
+  "prompt D-pad highlight direction per action unresolved",
+  "party/currency/avatar emblems, car_body, decal, anthem, goal explosion are approximations",
+  "text uses system fonts (Barlow Condensed/Inter fallbacks), real UE6 font unidentified",
+  "items/trails not vectorized (illustrative art, PNG only)",
+  "HUD v2 sheet (1000568028) differs from footage (ball cam square badge); not used as reference"
+ ]
+}

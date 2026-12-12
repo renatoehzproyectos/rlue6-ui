@@ -1,0 +1,255 @@
+{
+ "note": "States are only listed when at least one frame shows them. Frame ids refer to research/contact_sheet_index.json.",
+ "components": [
+  {
+   "component": "menu_item",
+   "states": [
+    {
+     "name": "selected",
+     "evidence": [
+      "main-09",
+      "main-10",
+      "main-11 (GARAGE: main-12..28)",
+      "main-29..31 (PLAY)"
+     ],
+     "visual": "orange slanted highlight, dark text"
+    },
+    {
+     "name": "adjacent",
+     "evidence": [
+      "main-12..28 (PLAY white above selected)"
+     ],
+     "visual": "white text, no highlight"
+    },
+    {
+     "name": "dim",
+     "evidence": [
+      "main-00..08",
+      "main-24..28"
+     ],
+     "visual": "low-opacity white/grey text; appears to fade progressively down the list (unverified)"
+    },
+    {
+     "name": "highlight_transition",
+     "evidence": [
+      "main-32..35"
+     ],
+     "visual": "highlight shows a white block at its right end while shrinking/growing - animation frame, see animations.json"
+    }
+   ]
+  },
+  {
+   "component": "selector_card",
+   "states": [
+    {
+     "name": "loading_placeholder",
+     "evidence": [
+      "sele-00"
+     ],
+     "visual": "grey blank cards with spinner glyph; middle card has orange border"
+    },
+    {
+     "name": "partial_reveal",
+     "evidence": [
+      "sele-01",
+      "sele-02",
+      "sele-03"
+     ],
+     "visual": "artwork appears with white wipe blocks"
+    },
+    {
+     "name": "focused",
+     "evidence": [
+      "sele-04 (card1)",
+      "sele-05..06 (card2)",
+      "sele-07..11 (card3)"
+     ],
+     "visual": "orange border (card1 red art: orange border; others also orange)"
+    },
+    {
+     "name": "unfocused",
+     "evidence": [
+      "sele-04..13"
+     ],
+     "visual": "no border"
+    }
+   ]
+  },
+  {
+   "component": "garage_tile",
+   "states": [
+    {
+     "name": "default",
+     "evidence": [
+      "root-47"
+     ],
+     "visual": "navy tile with dot texture, yellow new-dot top-left"
+    },
+    {
+     "name": "selected",
+     "evidence": [
+      "root-47",
+      "root-13",
+      "root-28..32"
+     ],
+     "visual": "orange border"
+    },
+    {
+     "name": "equipped",
+     "evidence": [
+      "root-47"
+     ],
+     "visual": "blue check badge top-right + blue underline"
+    },
+    {
+     "name": "empty_placeholder",
+     "evidence": [
+      "root-47",
+      "root-28"
+     ],
+     "visual": "flat grey tile, no icon"
+    }
+   ]
+  },
+  {
+   "component": "category_tab",
+   "states": [
+    {
+     "name": "selected",
+     "evidence": [
+      "root-47"
+     ],
+     "visual": "white circular background behind icon"
+    },
+    {
+     "name": "unselected",
+     "evidence": [
+      "root-47"
+     ],
+     "visual": "grey icon on dark pill"
+    }
+   ]
+  },
+  {
+   "component": "paint_swatch",
+   "states": [
+    {
+     "name": "none_selected",
+     "evidence": [
+      "root-24",
+      "root-33"
+     ],
+     "visual": "prohibition glyph tile, orange frame when focused"
+    },
+    {
+     "name": "focused",
+     "evidence": [
+      "root-24",
+      "root-36",
+      "root-37"
+     ],
+     "visual": "orange frame"
+    },
+    {
+     "name": "default",
+     "evidence": [
+      "root-24..25"
+     ],
+     "visual": "flat colour tile with folded corner"
+    }
+   ]
+  },
+  {
+   "component": "button",
+   "states": [
+    {
+     "name": "primary_default",
+     "evidence": [
+      "root-47"
+     ],
+     "visual": "solid blue, white label, icon right"
+    },
+    {
+     "name": "secondary_default",
+     "evidence": [
+      "root-47"
+     ],
+     "visual": "white/light grey, dark label, small icon right"
+    },
+    {
+     "name": "hover/pressed/disabled",
+     "evidence": [],
+     "status": "not observed"
+    }
+   ]
+  },
+  {
+   "component": "dialog",
+   "states": [
+    {
+     "name": "open_modal",
+     "evidence": [
+      "root-12",
+      "root-14"
+     ],
+     "visual": "centred modal over blurred scene, fields and 2 buttons"
+    },
+    {
+     "name": "closed",
+     "evidence": [
+      "root-13"
+     ],
+     "visual": "no modal"
+    }
+   ]
+  },
+  {
+   "component": "hud_boost",
+   "states": [
+    {
+     "name": "unlimited(infinity)",
+     "evidence": [
+      "match-00..35"
+     ],
+     "visual": "ring with infinity symbol"
+    },
+    {
+     "name": "partial/empty boost",
+     "evidence": [],
+     "status": "not observed"
+    }
+   ]
+  },
+  {
+   "component": "hud_prompts",
+   "states": [
+    {
+     "name": "visible",
+     "evidence": [
+      "match-00..29"
+     ],
+     "visual": "6-row list bottom-left"
+    },
+    {
+     "name": "hidden",
+     "evidence": [
+      "match-30..35"
+     ],
+     "visual": "list absent"
+    }
+   ]
+  },
+  {
+   "component": "save_indicator",
+   "states": [
+    {
+     "name": "saving",
+     "evidence": [
+      "root-37"
+     ],
+     "visual": "SAVING... text top-left"
+    }
+   ]
+  }
+ ]
+}

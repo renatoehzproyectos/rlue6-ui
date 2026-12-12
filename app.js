@@ -1,49 +1,66 @@
-const screens = ["main","selector","garage","gameplay"];
-function showScreen(name){
-  const target = name==="main"?"main":name;
-  document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));
-  const el=document.getElementById("screen-"+target);
-  if(el) el.classList.add("active");
-  document.querySelectorAll(".bottom-nav button").forEach(b=>b.classList.toggle("active",b.dataset.go===name));
-}
-document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>showScreen(b.dataset.go)));
-document.querySelectorAll(".paint").forEach(b=>b.addEventListener("click",()=>{
-  document.querySelectorAll(".paint").forEach(x=>x.classList.remove("active"));
-  b.classList.add("active");
-  const car=document.querySelector(".garage-car .car-body");
-  if(car) car.style.background=`linear-gradient(180deg, color-mix(in srgb, ${getComputedStyle(b).getPropertyValue("--sw")} 68%, white), ${getComputedStyle(b).getPropertyValue("--sw")} 28%, #091a31)`;
-}));
-const items=[
- ["trail_classic.png","CLÁSICO"],["trail_cyan.png","CIAN"],["trail_blue.png","AZUL"],["trail_green.png","VERDE"],
- ["trail_purple_pink.png","PÚRPURA"],["trail_yellow.png","AMARILLO"],["trail_orange.png","NARANJA"],["trail_red.png","ROJO"],
- ["trail_white.png","BLANCO"],["trail_patterned_chain.png","CADENA"],["no_topper.png","SIN ADORNO"],["halo.png","HALO"],
- ["crown.png","CORONA"],["ghost.png","FANTASMA"],["birthday_cake.png","PASTEL"],["cap_hat.png","GORRA"]
+(() => {
+"use strict";
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const screen=$("#screen"), modalRoot=$("#modalRoot"), toastRoot=$("#toastRoot");
+const state={page:"home",menu:0,card:1,category:4,item:0,paint:"#282828",preset:"Octane clásico",modal:null,settings:"CONTROLES",score:0,boost:100,car:{x:48,y:67,a:0},keys:{},gameLoop:null,gameTime:0};
+const menu=["JUGAR","GARAGE","PASE DE COHETE","TIENDA DE OBJETOS","PERFIL","AJUSTES"];
+const cards=[
+ {title:"PARTIDO PERSONALIZADO",caption:"CREA TU PROPIA PARTIDA",img:"assets/selector_reference_1.jpg",page:"custom"},
+ {title:"JUEGO LIBRE",caption:"ENTRENAMIENTO SIN LÍMITES",img:"assets/selector_reference_2.jpg",page:"freeplay"},
+ {title:"UNRANKED 2V2",caption:"BUSCAR PARTIDA",img:"assets/selector_reference_3.jpg",page:"queue"}
 ];
-const grid=document.getElementById("itemGrid");
-items.forEach((it,i)=>{
- const tile=document.createElement("button");tile.className="item-tile"+(i===0?" selected":"");
- const image=document.createElement("img");image.src="/assets/inventory/"+it[0];image.alt=it[1];
- const dot=document.createElement("i");dot.className="new-dot";
- tile.append(image,dot);
- if(i===0){const check=document.createElement("img");check.className="equipped";check.src="/assets/svg/tabs/checkmark_equipped.svg";tile.append(check)}
- tile.addEventListener("click",()=>{
-   document.querySelectorAll(".item-tile").forEach(x=>x.classList.remove("selected"));
-   tile.classList.add("selected");
-   document.querySelector(".item-info h2").textContent=it[1];
-   document.querySelector(".item-info .item-preview img").src="/assets/inventory/"+it[0];
- });
- grid.append(tile);
-});
-document.querySelectorAll(".category-tabs button").forEach(btn=>btn.addEventListener("click",()=>{
- document.querySelectorAll(".category-tabs button").forEach(x=>x.classList.remove("active"));
- btn.classList.add("active");
- const title=btn.textContent.trim().split(/\s+/).slice(1).join(" ")||btn.textContent.trim();
- document.querySelector(".inventory-heading h2").textContent=title;
-}));
-document.addEventListener("keydown",e=>{
- if(e.key==="Escape"||e.key==="1")showScreen("main");
- if(e.key==="2")showScreen("selector");
- if(e.key==="3")showScreen("garage");
- if(e.key==="4")showScreen("gameplay");
-});
-showScreen("main");
+const cats=[
+ {name:"CARROCERÍA",icon:"car_body.svg",items:[["Octane","hat.png"],["Fennec","cap_hat.png"],["Dominus","library_card.png"],["Breakout","pancakes.png"],["Merc","sushi.png"]]},
+ {name:"RUEDAS",icon:"wheels.svg",items:[["Cristal","crown.png"],["OEM","halo.png"],["Cristiano","keyboard.png"],["Tunica","hat.png"],["Stern","library_card.png"]]},
+ {name:"ADORNO",icon:"topper.svg",items:[["Sin adorno","no_topper.png"],["Gorra","cap_hat.png"],["Corona","crown.png"],["Halo","halo.png"],["Fantasma","ghost.png"]]},
+ {name:"ANTENA",icon:"antenna_boost.svg",items:[["Clásica","sushi.png"],["Estrella","birthday_cake.png"]]},
+ {name:"RASTRO",icon:"trail.svg",items:[["Cian","trail_cyan.png"],["Azul","trail_blue.png"],["Verde","trail_green.png"],["Cadena","trail_patterned_chain.png"],["Blanco","trail_white.png"],["Amarillo","trail_yellow.png"],["Naranja","trail_orange.png"],["Rojo","trail_red.png"],["Púrpura","trail_purple_pink.png"],["Clásico","trail_classic.png"]]},
+ {name:"POTENCIADOR",icon:"antenna_boost.svg",items:[["Cian","trail_cyan.png"],["Naranja","trail_orange.png"],["Rojo","trail_red.png"]]},
+ {name:"HIMNO",icon:"engine_sound_anthem.svg",items:[["Sushi","sushi.png"],["Pancakes","pancakes.png"]]},
+ {name:"EXPLOSIÓN DE GOL",icon:"goal_explosion.svg",items:[["Fantasma","ghost.png"],["Cumpleaños","birthday_cake.png"],["Halo","halo.png"]]}
+];
+const paints=[["Negro","#282828"],["Azul cobalto","#3163d8"],["Carmesí","#c71518"],["Verde","#179c25"],["Gris","#a9a9a9"],["Lima","#b7f50a"],["Naranja","#f9880b"],["Rosa","#ee70b7"],["Púrpura","#9716cc"],["Azafrán","#f2d724"],["Siena","#864522"],["Celeste","#17b3e4"],["Blanco","#fefefe"]];
+function toast(msg){const el=document.createElement("div");el.className="toast";el.innerHTML=msg;toastRoot.append(el);setTimeout(()=>el.remove(),2600)}
+function setPage(p){stopGame();state.page=p;render()}
+function header(title,sub=""){return `<div class="page-head"><div class="eyebrow">${sub}</div><div class="page-title">${title}</div></div><button class="back-btn" data-action="back">‹ &nbsp; VOLVER</button>`}
+function carSVG(){const color=state.paint;return `<svg viewBox="0 0 800 390" role="img" aria-label="Vista previa del coche"><defs><linearGradient id="body" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#f3f7fc"/><stop offset=".24" stop-color="${color}"/><stop offset=".62" stop-color="${color}"/><stop offset="1" stop-color="#121b2a"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop stop-color="#a9d5f4"/><stop offset=".45" stop-color="#23384e"/><stop offset="1" stop-color="#0c1727"/></linearGradient><linearGradient id="rim"><stop stop-color="#eaf1fa"/><stop offset=".4" stop-color="#39485d"/><stop offset="1" stop-color="#090d15"/></linearGradient></defs>
+<ellipse cx="405" cy="338" rx="300" ry="30" fill="#000" opacity=".35"/>
+<g transform="translate(60 18)"><g fill="#080c13" stroke="#7e8b9e" stroke-width="7"><ellipse cx="155" cy="279" rx="63" ry="78"/><ellipse cx="544" cy="277" rx="63" ry="78"/></g><g fill="url(#rim)" stroke="#a9b4c2" stroke-width="5"><ellipse cx="155" cy="279" rx="37" ry="49"/><ellipse cx="544" cy="277" rx="37" ry="49"/></g><g stroke="#dce4ee" stroke-width="7"><path d="M155 238v82M119 279h72M127 250l56 58M183 250l-56 58M544 235v84M508 277h72M516 249l56 57M572 249l-56 57"/></g>
+<path d="M55 259 L76 205 Q103 172 193 155 L257 82 Q289 48 363 48 L483 57 Q540 62 581 120 L661 182 L680 246 L649 284 L80 289Z" fill="url(#body)" stroke="#d4e0ed" stroke-width="5"/>
+<path d="M245 93 Q273 62 359 64 L469 72 Q510 80 543 132 L385 139 L214 141Z" fill="url(#glass)" stroke="#c9d5e2" stroke-width="6"/>
+<path d="M385 142 L541 135 L590 185 L405 190Z" fill="#15263a" stroke="#8193a9" stroke-width="4"/>
+<path d="M77 205 L205 155 L385 151 L385 190 L105 228Z" fill="${color}" opacity=".9" stroke="#f5f7fc" stroke-width="3"/>
+<path d="M405 192 L650 184 L674 235 L405 250Z" fill="${color}" stroke="#dbe4ee" stroke-width="4"/>
+<path d="M601 198 L661 203 L672 229 L608 226Z" fill="#0c1727" stroke="#b7c4d4" stroke-width="4"/><path d="M611 211h47" stroke="#a8b6c8" stroke-width="6"/>
+<path d="M70 242 L670 243 L644 276 L86 278Z" fill="#101722" stroke="#8595a9" stroke-width="5"/>
+<path d="M105 222 L151 221 L160 239 L103 241Z" fill="#d8f5ff"/><path d="M635 219 L670 220 L670 238 L628 237Z" fill="#d8f5ff"/>
+<path d="M286 52 L290 32 L475 40 L506 65" fill="none" stroke="#d7e0ea" stroke-width="10"/><path d="M275 38 L492 45" stroke="${color}" stroke-width="6"/>
+<path d="M230 161 L247 147 M530 153 L546 166" stroke="#fff" stroke-width="5" opacity=".8"/></g></svg>`}
+function renderHome(){screen.innerHTML=`<div class="main-layout"><div class="hero"></div><div class="brand">ROCKET<br>LEAGUE<small>SOCCAR • ONLINE</small></div><div class="main-menu">${menu.map((m,i)=>`<button class="menu-item ${i===state.menu?"active":""}" data-menu="${i}">${m}</button>`).join("")}<div class="menu-sub">◉ &nbsp; ${"JUGADOR EN LÍNEA"}</div></div><div class="version">SEASON 21 &nbsp; • &nbsp; UE UI STUDY BUILD</div></div>`;$("#footerLeft").textContent="◉  MENÚ PRINCIPAL";$("#footerRight").textContent="ENTER  SELECCIONAR"}
+function renderSelector(){screen.innerHTML=`${header("SELECCIONAR LISTA DE JUEGO","JUGAR / MODOS")}<div class="selector">${cards.map((c,i)=>`<article class="mode-card ${state.card===i?"focused":""}" data-card="${i}"><img src="${c.img}" alt=""><div class="card-shade"></div><div class="card-title">${c.title}</div><div class="card-caption">${c.caption}</div><div class="focus-line"></div></article>`).join("")}</div>`;$("#footerLeft").textContent="◉  JUGAR";$("#footerRight").textContent="← →  NAVEGAR  •  ENTER  SELECCIONAR"}
+function renderGarage(){const cat=cats[state.category],items=cat.items;screen.innerHTML=`${header("GARAGE","PERSONALIZACIÓN / PREDEFINIDO")}<div class="garage-wrap"><section class="garage-stage"><div class="stage-glow"></div><div class="platform"></div><div class="car-art">${carSVG()}</div></section><aside class="garage-panel"><h2 class="panel-title">${state.preset.toUpperCase()}</h2><div class="panel-desc">OCTANE · CLÁSICO<br>PREDEFINIDO ${String(state.category+1).padStart(2,"0")}<br><span style="color:#77a4ff">● EQUIPADO</span></div><div class="panel-rule"></div><button class="blue-btn" data-action="itemActions">ACCIONES DE OBJETO　›</button><button class="white-btn" data-action="customize">PERSONALIZAR　›</button><button class="ghost-btn" data-action="preset">＋　CREAR PREDEFINIDO</button></aside><div class="garage-bottom"><div class="category-label">${cat.name}</div><div class="category-row">${cats.map((c,i)=>`<button class="category-tab ${i===state.category?"active":""}" data-cat="${i}" title="${c.name}"><img src="assets/svg/tabs/${c.icon}"></button>`).join("")}<button class="category-tab" data-action="filter" title="Buscar">⌕</button></div><div class="item-grid">${items.concat(items).slice(0,8).map((it,i)=>`<button class="item-tile ${i===state.item?"selected":""} ${i===0?"equipped":""}" data-item="${i}"><img src="assets/inventory/${it[1]}" alt="${it[0]}"><span style="position:absolute;bottom:3px;left:5px;font-size:8px;color:#dbe4f0">${it[0]}</span></button>`).join("")}</div></div></div>`;$("#footerLeft").textContent="◉  GARAGE";$("#footerRight").textContent="L1 / R1  CATEGORÍA  •  ESC  VOLVER"}
+function renderCustomize(){screen.innerHTML=`${header("PERSONALIZAR","GARAGE / CARROCERÍA")}<div class="garage-wrap"><section class="garage-stage"><div class="stage-glow"></div><div class="platform"></div><div class="car-art">${carSVG()}</div></section><aside class="garage-panel"><h2 class="panel-title">COLOR DE LA CARROCERÍA</h2><p class="panel-desc">Selecciona el acabado y el color de tu equipo.</p><div class="tabs"><button class="tab active">AZUL</button><button class="tab">NARANJA</button></div><div class="swatches">${paints.map(([n,c])=>`<button class="swatch ${state.paint===c?"active":""}" data-paint="${c}" title="${n}" style="background:${c}"></button>`).join("")}</div><div class="panel-rule"></div><button class="blue-btn" data-action="savePaint">GUARDAR CAMBIOS</button><button class="white-btn" data-action="back">VOLVER AL GARAGE</button></aside></div>`;$("#footerLeft").textContent="◉  PERSONALIZACIÓN"}
+function renderSettings(){const opts={CONTROLES:[["Distribución","Predeterminada"],["Sensibilidad de dirección","1.40"],["Sensibilidad aérea","1.30"],["Vibración","Activada"],["Cámara de balón","Activada"]],VIDEO:[["Modo de pantalla","Pantalla completa"],["Resolución","1920 × 1080"],["Calidad de renderizado","Alta"],["V-Sync","Desactivado"]],AUDIO:[["Volumen general","80%"],["Música","55%"],["Efectos","90%"]],INTERFAZ:[["Escala de interfaz","100%"],["Idioma","Español"],["Mostrar notificaciones","Activado"]]}[state.settings];screen.innerHTML=`${header("AJUSTES","CONFIGURACIÓN")}<div class="settings-layout"><nav class="settings-nav">${["CONTROLES","VIDEO","AUDIO","INTERFAZ"].map(x=>`<button class="${state.settings===x?"active":""}" data-setting="${x}">${x}</button>`).join("")}</nav><section class="settings-content"><h2 class="panel-title">${state.settings}</h2>${opts.map(([k,v],i)=>`<div class="setting-row"><span>${k}</span>${i===1&&state.settings==="CONTROLES"?`<input type="range" min="0" max="3" step=".05" value="1.4">`:`<select><option>${v}</option><option>${v==="Activada"?"Desactivada":"Predeterminada"}</option></select>`}</div>`).join("")}<button class="blue-btn" data-action="saveSettings">APLICAR</button></section></div>`}
+function renderSimple(title,desc,buttons){screen.innerHTML=`${header(title,"ROCKET LEAGUE")}<div class="garage-panel" style="width:min(520px,90%);margin:auto"><h2 class="panel-title">${title}</h2><p class="panel-desc">${desc}</p>${buttons.map(([t,a])=>`<button class="blue-btn" data-action="${a}">${t}　›</button>`).join("")}</div>`}
+function renderGame(){screen.innerHTML=`<div class="playground"><div class="pitch"></div><div class="ball" id="ball"></div><div class="player-car" id="playerCar"></div><div class="game-hud"><button class="game-exit" data-action="exitGame">Ⅱ　SALIR</button><div class="score"><span id="score">0</span>　:　0</div><div class="game-help">W / ↑　ACELERAR<br>A D / ← →　GIRAR<br>SPACE　IMPULSO<br>R　REINICIAR BALÓN</div><div class="boost" id="boost">100</div><div class="touch-controls"><button data-key="ArrowLeft">◀</button><button data-key="ArrowUp">▲</button><button data-key="ArrowRight">▶</button><button data-key=" ">BOOST</button></div></div></div>`;$("#footerLeft").textContent="◉  JUEGO LIBRE";$("#footerRight").textContent="WASD / FLECHAS  •  ESPACIO BOOST";startGame()}
+function render(){if(state.page==="home")renderHome();else if(state.page==="selector")renderSelector();else if(state.page==="garage")renderGarage();else if(state.page==="customize")renderCustomize();else if(state.page==="settings")renderSettings();else if(state.page==="freeplay")renderGame();else if(state.page==="queue")renderSimple("BUSCANDO PARTIDA","Conectando con los servidores de Rocket League…", [["CANCELAR BÚSQUEDA","back"]]);else if(state.page==="custom")renderSimple("PARTIDO PERSONALIZADO","Configura una partida privada con tus propias reglas.",[["CREAR PARTIDA","createMatch"],["UNIRSE A PARTIDA","joinMatch"]]);else if(state.page==="shop")renderSimple("TIENDA DE OBJETOS","Explora los objetos destacados de esta temporada.",[["OBJETOS DESTACADOS","shopInfo"],["ROTACIÓN DIARIA","shopInfo"]]);else if(state.page==="profile")renderSimple("PERFIL","Jugador: Lua AI · Nivel 42 · En línea.",[["ESTADÍSTICAS","stats"],["PREMIOS","stats"]]);else if(state.page==="pass")renderSimple("PASE DE COHETE","Temporada 21 · Progreso de temporada: nivel 42.",[["VER RECOMPENSAS","stats"]]);}
+function openModal(title,body,buttons){modalRoot.innerHTML=`<div class="modal-backdrop" data-action="closeModal"><section class="modal" role="dialog" aria-modal="true"><h2>${title}</h2>${body}<div class="modal-actions">${buttons.map(([t,a,cls])=>`<button class="${cls||"ghost-btn"}" data-action="${a}">${t}</button>`).join("")}</div></section></div>`}
+function closeModal(){modalRoot.innerHTML=""}
+function action(a){switch(a){case"back":setPage(state.page==="selector"?"home":state.page==="customize"?"garage":"home");break;case"itemActions":openModal("ACCIONES DE OBJETO",`<p>OCTANE · ${cats[state.category].items[state.item%cats[state.category].items.length][0]}</p><p>Este objeto está disponible en tu inventario.</p>`,[["EQUIPAR","equip","blue-btn"],["CERRAR","closeModal","white-btn"]]);break;case"customize":setPage("customize");break;case"preset":openModal("CREAR PREDEFINIDO",`<p>Guarda tu configuración actual para cambiar de estilo cuando quieras.</p><input id="presetName" maxlength="24" placeholder="Nombre del predefinido" value="Mi predefinido">`,[["CANCELAR","closeModal","ghost-btn"],["CONFIRMAR","createPreset","blue-btn"]]);break;case"createPreset":{const n=$("#presetName")?.value.trim();if(!n){toast("Escribe un nombre para el predefinido.");break}state.preset=n;closeModal();render();toast("Predefinido <strong>"+n+"</strong> creado.");break}case"equip":closeModal();toast("Objeto equipado correctamente.");break;case"savePaint":toast("CAMBIOS GUARDADOS");setPage("garage");break;case"saveSettings":toast("Ajustes aplicados.");break;case"filter":openModal("BUSCAR OBJETO",`<p>Filtra tu inventario por nombre.</p><input id="filterText" placeholder="Buscar en inventario…">`,[["CERRAR","closeModal","white-btn"]]);break;case"exitGame":setPage("selector");break;case"createMatch":toast("Sala privada creada.");break;case"joinMatch":openModal("UNIRSE A PARTIDA",`<input placeholder="Introduce el código de la sala">`,[["CANCELAR","closeModal"],["UNIRSE","closeModal","blue-btn"]]);break;case"shopInfo":case"stats":toast("Esta sección es una recreación visual interactiva.");break;case"invite":closeModal();toast("Invitación enviada.");break;case"closeModal":closeModal();break}}
+screen.addEventListener("click",e=>{const b=e.target.closest("[data-menu],[data-card],[data-cat],[data-item],[data-paint],[data-setting],[data-action]");if(!b)return;if(b.dataset.menu!==undefined){state.menu=+b.dataset.menu;const p=["selector","garage","pass","shop","profile","settings"][state.menu];if(p==="selector")state.card=1;setPage(p)}else if(b.dataset.card!==undefined){state.card=+b.dataset.card;const p=cards[state.card].page;if(p==="queue"){setPage("queue");setTimeout(()=>{if(state.page==="queue")toast("No se encontró una partida. Inténtalo de nuevo.")},4200)}else setPage(p)}else if(b.dataset.cat!==undefined){state.category=+b.dataset.cat;state.item=0;render()}else if(b.dataset.item!==undefined){state.item=+b.dataset.item;render()}else if(b.dataset.paint){state.paint=b.dataset.paint;render()}else if(b.dataset.setting){state.settings=b.dataset.setting;render()}else if(b.dataset.action)action(b.dataset.action)});
+$("#partyBtn").onclick=()=>openModal("GRUPO",`<p>Invita a tus amigos para formar un equipo.</p><input placeholder="Nombre de usuario o ID">`,[["CERRAR","closeModal"],["INVITAR","invite","blue-btn"]]);
+$("#searchBtn").onclick=()=>openModal("BUSCAR",`<input id="globalSearch" placeholder="Buscar jugador, objeto o modo…">`,[["CERRAR","closeModal"]]);
+$("#creditsBtn").onclick=()=>toast("Saldo de créditos: <strong>2.450</strong>");
+$("#notifBtn").onclick=()=>openModal("NOTIFICACIONES",`<p>• Recompensa de temporada disponible.</p><p>• Tu predefinido está listo para equipar.</p>`,[["MARCAR COMO LEÍDAS","closeModal","blue-btn"]]);
+$("#profileBtn").onclick=()=>setPage("profile");
+modalRoot.addEventListener("click",e=>{if(e.target.classList.contains("modal-backdrop"))closeModal();else{const b=e.target.closest("[data-action]");if(b)action(b.dataset.action)}});
+function startGame(){state.gameTime=0;const tick=()=>{if(state.page!=="freeplay")return;const k=state.keys;let car=state.car;if(k.ArrowLeft||k.a)car.a-=3.1;if(k.ArrowRight||k.d)car.a+=3.1;const rad=car.a*Math.PI/180;if(k.ArrowUp||k.w){car.x+=Math.sin(rad)*.45;car.y-=Math.cos(rad)*.45}if(k.ArrowDown||k.s){car.x-=Math.sin(rad)*.25;car.y+=Math.cos(rad)*.25}if(k[" "]){car.x+=Math.sin(rad)*.7;car.y-=Math.cos(rad)*.7;state.boost=Math.max(0,state.boost-.7)}else state.boost=Math.min(100,state.boost+.12);car.x=Math.max(8,Math.min(90,car.x));car.y=Math.max(20,Math.min(88,car.y));const el=$("#playerCar");if(el){el.style.left=car.x+"%";el.style.top=car.y+"%";el.style.transform=`rotate(${car.a}deg)`;$("#boost").textContent=Math.round(state.boost)}const ball=$("#ball");if(ball){const bx=parseFloat(ball.style.left||"52"),by=parseFloat(ball.style.top||"48");const dx=bx-car.x,dy=by-car.y;if(Math.hypot(dx,dy)<5){ball.style.left=Math.max(5,Math.min(90,bx+(Math.random()-.5)*14))+"%";ball.style.top=Math.max(20,Math.min(80,by-8))+"%";state.score++;$("#score").textContent=state.score}}state.gameLoop=requestAnimationFrame(tick)};state.gameLoop=requestAnimationFrame(tick)}
+function stopGame(){if(state.gameLoop)cancelAnimationFrame(state.gameLoop);state.gameLoop=null}
+window.addEventListener("keydown",e=>{if(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"," "].includes(e.key))e.preventDefault();state.keys[e.key]=true;if(e.key==="Escape"){if(modalRoot.innerHTML)closeModal();else if(state.page!=="home")setPage(state.page==="selector"?"home":"home")}if(state.page==="home"){if(e.key==="ArrowDown"){state.menu=(state.menu+1)%menu.length;render()}if(e.key==="ArrowUp"){state.menu=(state.menu+menu.length-1)%menu.length;render()}if(e.key==="Enter"){const p=["selector","garage","pass","shop","profile","settings"][state.menu];setPage(p)}}if(state.page==="selector"){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){state.card=(state.card+(e.key==="ArrowRight"?1:2))%3;render()}if(e.key==="Enter"){const p=cards[state.card].page;setPage(p)}}if(state.page==="freeplay"&&e.key.toLowerCase()==="r"){const b=$("#ball");if(b){b.style.left="52%";b.style.top="48%";toast("Balón reiniciado.")}}});
+window.addEventListener("keyup",e=>state.keys[e.key]=false);
+window.addEventListener("blur",()=>state.keys={});
+screen.addEventListener("pointerdown",e=>{const b=e.target.closest("[data-key]");if(b){e.preventDefault();state.keys[b.dataset.key]=true;b.setPointerCapture?.(e.pointerId)}});
+screen.addEventListener("pointerup",e=>{const b=e.target.closest("[data-key]");if(b){e.preventDefault();state.keys[b.dataset.key]=false}});
+screen.addEventListener("pointercancel",e=>{const b=e.target.closest("[data-key]");if(b)state.keys[b.dataset.key]=false});
+render();
+})();
