@@ -1,0 +1,19 @@
+{
+ "per_category": {
+  "global": 0.34,
+  "navigation": 0.48,
+  "menus": 0.4,
+  "cards": 0.35,
+  "panels": 0.3,
+  "buttons": 0.4,
+  "hud": 0.37,
+  "notifications": 0.15,
+  "garage": 0.4,
+  "inventory": 0.4,
+  "matchmaking": 0.3,
+  "dialogs": 0.3
+ },
+ "overall_mean": 0.36,
+ "scale": "0-1; confidence reflects evidence quality (filmed monitor + AI sheets), not visual polish",
+ "measurement_accuracy": "all geometry estimated, +-15-30 px at 1080p; 4 of 195 frames rectified"
+}

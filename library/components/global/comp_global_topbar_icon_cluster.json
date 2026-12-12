@@ -1,0 +1,78 @@
+{
+ "id": "comp_global_topbar_icon_cluster",
+ "name": "Top-left icon cluster",
+ "category": "global",
+ "description": "Pill with party, search, currency icons (top-left, all menu screens)",
+ "source_references": [
+  "main-30",
+  "sele-13",
+  "root-47"
+ ],
+ "associated_assets": [
+  "assets/svg/ui/icon_001_party.svg",
+  "assets/svg/ui/icon_002_search.svg",
+  "assets/svg/ui/icon_003_currency.svg"
+ ],
+ "dimensions": [
+  {
+   "element": "mm_topleft_icons",
+   "screen": "main_menu",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 103,
+    "y": 0,
+    "width": 174,
+    "height": 29
+   },
+   "normalized_bounds": {
+    "x": 0.0536,
+    "y": 0.0,
+    "width": 0.0906,
+    "height": 0.0269
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "sel_topleft",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 92,
+    "y": 40,
+    "width": 171,
+    "height": 55
+   },
+   "normalized_bounds": {
+    "x": 0.0479,
+    "y": 0.037,
+    "width": 0.0891,
+    "height": 0.0509
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "gar_topleft",
+   "screen": "garage",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 108,
+    "y": 46,
+    "width": 166,
+    "height": 46
+   },
+   "normalized_bounds": {
+    "x": 0.0563,
+    "y": 0.0426,
+    "width": 0.0865,
+    "height": 0.0426
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {},
+ "states": [],
+ "animation_refs": [],
+ "confidence": 0.45,
+ "status": "partially_documented",
+ "notes": ""
+}

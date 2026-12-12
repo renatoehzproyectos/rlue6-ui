@@ -1,0 +1,23 @@
+{
+ "id": "comp_hud_dpad",
+ "name": "D-pad glyph set",
+ "category": "hud",
+ "description": "Full + 4 directional highlight variants",
+ "source_references": [
+  "AI sheet"
+ ],
+ "associated_assets": [
+  "assets/svg/hud/06_dpad_full.svg",
+  "assets/svg/hud/07_dpad_up.svg",
+  "assets/svg/hud/08_dpad_down.svg",
+  "assets/svg/hud/09_dpad_left.svg",
+  "assets/svg/hud/10_dpad_right.svg"
+ ],
+ "dimensions": "not_measured",
+ "styling": {},
+ "states": [],
+ "animation_refs": [],
+ "confidence": 0.4,
+ "status": "partially_documented",
+ "notes": ""
+}

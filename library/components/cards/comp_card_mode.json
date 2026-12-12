@@ -1,0 +1,137 @@
+{
+ "id": "comp_card_mode",
+ "name": "Mode card",
+ "category": "cards",
+ "description": "Portrait card with title and artwork (UNRANKED 2V2 / JUEGO LIBRE / PARTIDO PERSONALIZADO), orange border when focused",
+ "source_references": [
+  "sele-04..13"
+ ],
+ "associated_assets": [
+  "assets/extracted/selector/card_unranked_2v2_focused.png",
+  "assets/extracted/selector/card_juego_libre.png",
+  "assets/extracted/selector/card_partido_personalizado.png"
+ ],
+ "dimensions": [
+  {
+   "element": "sel_card1",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 270,
+    "y": 237,
+    "width": 501,
+    "height": 679
+   },
+   "normalized_bounds": {
+    "x": 0.1406,
+    "y": 0.2194,
+    "width": 0.2609,
+    "height": 0.6287
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "sel_card2",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 791,
+    "y": 247,
+    "width": 455,
+    "height": 637
+   },
+   "normalized_bounds": {
+    "x": 0.412,
+    "y": 0.2287,
+    "width": 0.237,
+    "height": 0.5898
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "sel_card3",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 1270,
+    "y": 244,
+    "width": 422,
+    "height": 620
+   },
+   "normalized_bounds": {
+    "x": 0.6615,
+    "y": 0.2259,
+    "width": 0.2198,
+    "height": 0.5741
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "sel_title1",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 340,
+    "y": 316,
+    "width": 361,
+    "height": 55
+   },
+   "normalized_bounds": {
+    "x": 0.1771,
+    "y": 0.2926,
+    "width": 0.188,
+    "height": 0.0509
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "sel_title2",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 877,
+    "y": 336,
+    "width": 284,
+    "height": 55
+   },
+   "normalized_bounds": {
+    "x": 0.4568,
+    "y": 0.3111,
+    "width": 0.1479,
+    "height": 0.0509
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "sel_title3",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 1282,
+    "y": 336,
+    "width": 396,
+    "height": 42
+   },
+   "normalized_bounds": {
+    "x": 0.6677,
+    "y": 0.3111,
+    "width": 0.2062,
+    "height": 0.0389
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {
+  "typography": "type_selector_card_title"
+ },
+ "states": [
+  "focused",
+  "unfocused"
+ ],
+ "animation_refs": [
+  "anim_selector_focus_move"
+ ],
+ "confidence": 0.35,
+ "status": "partially_documented",
+ "notes": "crops include baked text; reference only"
+}

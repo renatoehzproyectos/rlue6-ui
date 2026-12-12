@@ -1,0 +1,48 @@
+{
+ "id": "comp_hud_action_prompts",
+ "name": "Action prompt list",
+ "category": "hud",
+ "description": "6 rows: Reset Kickoff, Take Possession, Start Dribble, Pass Ball, Launch Ball, Defend Shot",
+ "source_references": [
+  "match-00..29"
+ ],
+ "associated_assets": [
+  "assets/svg/hud/11_reset_kickoff.svg",
+  "assets/svg/hud/12_take_possession.svg",
+  "assets/svg/hud/13_start_dribble.svg",
+  "assets/svg/hud/14_pass_ball.svg",
+  "assets/svg/hud/15_launch_ball.svg",
+  "assets/svg/hud/16_defend_shot.svg"
+ ],
+ "dimensions": [
+  {
+   "element": "hud_prompts",
+   "screen": "hud",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 53,
+    "y": 798,
+    "width": 191,
+    "height": 251
+   },
+   "normalized_bounds": {
+    "x": 0.0276,
+    "y": 0.7389,
+    "width": 0.0995,
+    "height": 0.2324
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {
+  "typography": "type_hud_prompt"
+ },
+ "states": [
+  "visible",
+  "hidden"
+ ],
+ "animation_refs": [],
+ "confidence": 0.4,
+ "status": "partially_documented",
+ "notes": "d-pad highlight direction per row unresolved"
+}

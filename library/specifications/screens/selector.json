@@ -1,0 +1,204 @@
+{
+ "id": "screen_selector",
+ "name": "Mode selector (3 cards)",
+ "reference_resolution": {
+  "width": 1920,
+  "height": 1080
+ },
+ "source_frame": "Footage/selector y pantalla de carga/Screenshot_20261211-143132_YouTube.png",
+ "rectified_frame": "references_rectified/sele-13_rect.png",
+ "measurement_method": "boxes placed by eye on a manually rectified frame of a filmed monitor; error likely +-15-30 px; NOT pixel-accurate",
+ "elements": [
+  {
+   "id": "sel_card1",
+   "name": "Card UNRANKED 2V2 (focused, orange border)",
+   "bounds": {
+    "x": 270,
+    "y": 237,
+    "width": 501,
+    "height": 679
+   },
+   "normalized_bounds": {
+    "x": 0.1406,
+    "y": 0.2194,
+    "width": 0.2609,
+    "height": 0.6287
+   },
+   "z_index": 10,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_card2",
+   "name": "Card JUEGO LIBRE",
+   "bounds": {
+    "x": 791,
+    "y": 247,
+    "width": 455,
+    "height": 637
+   },
+   "normalized_bounds": {
+    "x": 0.412,
+    "y": 0.2287,
+    "width": 0.237,
+    "height": 0.5898
+   },
+   "z_index": 10,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_card3",
+   "name": "Card PARTIDO PERSONALIZADO",
+   "bounds": {
+    "x": 1270,
+    "y": 244,
+    "width": 422,
+    "height": 620
+   },
+   "normalized_bounds": {
+    "x": 0.6615,
+    "y": 0.2259,
+    "width": 0.2198,
+    "height": 0.5741
+   },
+   "z_index": 10,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_title1",
+   "name": "Card title 1",
+   "bounds": {
+    "x": 340,
+    "y": 316,
+    "width": 361,
+    "height": 55
+   },
+   "normalized_bounds": {
+    "x": 0.1771,
+    "y": 0.2926,
+    "width": 0.188,
+    "height": 0.0509
+   },
+   "z_index": 20,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_title2",
+   "name": "Card title 2",
+   "bounds": {
+    "x": 877,
+    "y": 336,
+    "width": 284,
+    "height": 55
+   },
+   "normalized_bounds": {
+    "x": 0.4568,
+    "y": 0.3111,
+    "width": 0.1479,
+    "height": 0.0509
+   },
+   "z_index": 20,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_title3",
+   "name": "Card title 3",
+   "bounds": {
+    "x": 1282,
+    "y": 336,
+    "width": 396,
+    "height": 42
+   },
+   "normalized_bounds": {
+    "x": 0.6677,
+    "y": 0.3111,
+    "width": 0.2062,
+    "height": 0.0389
+   },
+   "z_index": 20,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_topleft",
+   "name": "Top-left icon cluster",
+   "bounds": {
+    "x": 92,
+    "y": 40,
+    "width": 171,
+    "height": 55
+   },
+   "normalized_bounds": {
+    "x": 0.0479,
+    "y": 0.037,
+    "width": 0.0891,
+    "height": 0.0509
+   },
+   "z_index": 30,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_topright",
+   "name": "Top-right avatar + counter",
+   "bounds": {
+    "x": 1754,
+    "y": 46,
+    "width": 99,
+    "height": 66
+   },
+   "normalized_bounds": {
+    "x": 0.9135,
+    "y": 0.0426,
+    "width": 0.0516,
+    "height": 0.0611
+   },
+   "z_index": 30,
+   "status": "estimated",
+   "confidence": 0.4
+  },
+  {
+   "id": "sel_bottomright_prompt",
+   "name": "Bottom-right prompt",
+   "bounds": {
+    "x": 1791,
+    "y": 996,
+    "width": 82,
+    "height": 40
+   },
+   "normalized_bounds": {
+    "x": 0.9328,
+    "y": 0.9222,
+    "width": 0.0427,
+    "height": 0.037
+   },
+   "z_index": 30,
+   "status": "estimated",
+   "confidence": 0.25
+  },
+  {
+   "id": "sel_background",
+   "name": "Red-to-blue/purple gradient background with diagonal wave texture",
+   "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+   },
+   "normalized_bounds": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 1.0,
+    "height": 1.0
+   },
+   "z_index": 0,
+   "status": "estimated",
+   "confidence": 0.5
+  }
+ ],
+ "notes": "Cards are portrait (~0.74 aspect for card1, ~0.71 for 2-3, estimated); decreasing widths probably keystone error, not design. Focused card has orange border and appears larger (unverified)."
+}

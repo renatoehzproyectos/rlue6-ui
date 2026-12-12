@@ -1,0 +1,25 @@
+{
+ "id": "comp_garage_paint_swatch_grid",
+ "name": "Paint swatch grid",
+ "category": "garage",
+ "description": "Flat colour tiles with fold corner, none tile, large rainbow picker for body colour",
+ "source_references": [
+  "root-18..25",
+  "root-36",
+  "root-37"
+ ],
+ "associated_assets": [
+  "assets/svg/swatches/"
+ ],
+ "dimensions": "not_measured",
+ "styling": {},
+ "states": [
+  "none_selected",
+  "focused",
+  "default"
+ ],
+ "animation_refs": [],
+ "confidence": 0.5,
+ "status": "partially_documented",
+ "notes": ""
+}

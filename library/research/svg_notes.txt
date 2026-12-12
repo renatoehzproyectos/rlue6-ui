@@ -1,0 +1,1 @@
+prompt D-pad icons: highlighted direction per action NOT resolved from sources; drawn neutral.

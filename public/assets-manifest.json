@@ -1,0 +1,552 @@
+[
+  {
+    "name": "menu highlight selected",
+    "category": "decorative",
+    "path": "/library/assets/decorative/menu_highlight_selected.svg"
+  },
+  {
+    "name": "swatch black selected",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_black_selected.svg"
+  },
+  {
+    "name": "swatch cobalt",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_cobalt.svg"
+  },
+  {
+    "name": "swatch crimson",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_crimson.svg"
+  },
+  {
+    "name": "swatch forest green",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_forest_green.svg"
+  },
+  {
+    "name": "swatch grey",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_grey.svg"
+  },
+  {
+    "name": "swatch lime",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_lime.svg"
+  },
+  {
+    "name": "swatch none",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_none.svg"
+  },
+  {
+    "name": "swatch orange",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_orange.svg"
+  },
+  {
+    "name": "swatch pink",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_pink.svg"
+  },
+  {
+    "name": "swatch purple",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_purple.svg"
+  },
+  {
+    "name": "swatch saffron",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_saffron.svg"
+  },
+  {
+    "name": "swatch sienna",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_sienna.svg"
+  },
+  {
+    "name": "swatch sky blue",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_sky_blue.svg"
+  },
+  {
+    "name": "swatch titanium white",
+    "category": "garage",
+    "path": "/library/assets/garage/swatch_titanium_white.svg"
+  },
+  {
+    "name": "01 boost ring",
+    "category": "hud",
+    "path": "/library/assets/hud/01_boost_ring.svg"
+  },
+  {
+    "name": "02 infinity sym",
+    "category": "hud",
+    "path": "/library/assets/hud/02_infinity_sym.svg"
+  },
+  {
+    "name": "03 boost meter full",
+    "category": "hud",
+    "path": "/library/assets/hud/03_boost_meter_full.svg"
+  },
+  {
+    "name": "04 ball cam",
+    "category": "hud",
+    "path": "/library/assets/hud/04_ball_cam.svg"
+  },
+  {
+    "name": "05 r stick",
+    "category": "hud",
+    "path": "/library/assets/hud/05_r_stick.svg"
+  },
+  {
+    "name": "06 dpad full",
+    "category": "hud",
+    "path": "/library/assets/hud/06_dpad_full.svg"
+  },
+  {
+    "name": "07 dpad up",
+    "category": "hud",
+    "path": "/library/assets/hud/07_dpad_up.svg"
+  },
+  {
+    "name": "08 dpad down",
+    "category": "hud",
+    "path": "/library/assets/hud/08_dpad_down.svg"
+  },
+  {
+    "name": "09 dpad left",
+    "category": "hud",
+    "path": "/library/assets/hud/09_dpad_left.svg"
+  },
+  {
+    "name": "10 dpad right",
+    "category": "hud",
+    "path": "/library/assets/hud/10_dpad_right.svg"
+  },
+  {
+    "name": "11 reset kickoff",
+    "category": "hud",
+    "path": "/library/assets/hud/11_reset_kickoff.svg"
+  },
+  {
+    "name": "12 take possession",
+    "category": "hud",
+    "path": "/library/assets/hud/12_take_possession.svg"
+  },
+  {
+    "name": "13 start dribble",
+    "category": "hud",
+    "path": "/library/assets/hud/13_start_dribble.svg"
+  },
+  {
+    "name": "14 pass ball",
+    "category": "hud",
+    "path": "/library/assets/hud/14_pass_ball.svg"
+  },
+  {
+    "name": "15 launch ball",
+    "category": "hud",
+    "path": "/library/assets/hud/15_launch_ball.svg"
+  },
+  {
+    "name": "16 defend shot",
+    "category": "hud",
+    "path": "/library/assets/hud/16_defend_shot.svg"
+  },
+  {
+    "name": "antenna boost",
+    "category": "icons",
+    "path": "/library/assets/icons/antenna_boost.svg"
+  },
+  {
+    "name": "button prompt f",
+    "category": "icons",
+    "path": "/library/assets/icons/button_prompt_f.svg"
+  },
+  {
+    "name": "car body",
+    "category": "icons",
+    "path": "/library/assets/icons/car_body.svg"
+  },
+  {
+    "name": "checkmark equipped",
+    "category": "icons",
+    "path": "/library/assets/icons/checkmark_equipped.svg"
+  },
+  {
+    "name": "controller prompt",
+    "category": "icons",
+    "path": "/library/assets/icons/controller_prompt.svg"
+  },
+  {
+    "name": "decal paint",
+    "category": "icons",
+    "path": "/library/assets/icons/decal_paint.svg"
+  },
+  {
+    "name": "engine sound anthem",
+    "category": "icons",
+    "path": "/library/assets/icons/engine_sound_anthem.svg"
+  },
+  {
+    "name": "filter search",
+    "category": "icons",
+    "path": "/library/assets/icons/filter_search.svg"
+  },
+  {
+    "name": "goal explosion",
+    "category": "icons",
+    "path": "/library/assets/icons/goal_explosion.svg"
+  },
+  {
+    "name": "icon 001 party",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_001_party.svg"
+  },
+  {
+    "name": "icon 002 search",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_002_search.svg"
+  },
+  {
+    "name": "icon 003 currency",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_003_currency.svg"
+  },
+  {
+    "name": "icon 004 player avatar",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_004_player_avatar.svg"
+  },
+  {
+    "name": "icon 005 chat indicator",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_005_chat_indicator.svg"
+  },
+  {
+    "name": "icon 006 party add",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_006_party_add.svg"
+  },
+  {
+    "name": "icon 007 notif badge",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_007_notif_badge.svg"
+  },
+  {
+    "name": "icon 008 status indicator",
+    "category": "icons",
+    "path": "/library/assets/icons/icon_008_status_indicator.svg"
+  },
+  {
+    "name": "l1 button",
+    "category": "icons",
+    "path": "/library/assets/icons/l1_button.svg"
+  },
+  {
+    "name": "new indicator",
+    "category": "icons",
+    "path": "/library/assets/icons/new_indicator.svg"
+  },
+  {
+    "name": "quick menu",
+    "category": "icons",
+    "path": "/library/assets/icons/quick_menu.svg"
+  },
+  {
+    "name": "r1 button",
+    "category": "icons",
+    "path": "/library/assets/icons/r1_button.svg"
+  },
+  {
+    "name": "topper",
+    "category": "icons",
+    "path": "/library/assets/icons/topper.svg"
+  },
+  {
+    "name": "trail",
+    "category": "icons",
+    "path": "/library/assets/icons/trail.svg"
+  },
+  {
+    "name": "wheels",
+    "category": "icons",
+    "path": "/library/assets/icons/wheels.svg"
+  },
+  {
+    "name": "01 boost ring",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/01_boost_ring.svg"
+  },
+  {
+    "name": "02 infinity sym",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/02_infinity_sym.svg"
+  },
+  {
+    "name": "03 boost meter full",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/03_boost_meter_full.svg"
+  },
+  {
+    "name": "04 ball cam",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/04_ball_cam.svg"
+  },
+  {
+    "name": "05 r stick",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/05_r_stick.svg"
+  },
+  {
+    "name": "06 dpad full",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/06_dpad_full.svg"
+  },
+  {
+    "name": "07 dpad up",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/07_dpad_up.svg"
+  },
+  {
+    "name": "08 dpad down",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/08_dpad_down.svg"
+  },
+  {
+    "name": "09 dpad left",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/09_dpad_left.svg"
+  },
+  {
+    "name": "10 dpad right",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/10_dpad_right.svg"
+  },
+  {
+    "name": "11 reset kickoff",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/11_reset_kickoff.svg"
+  },
+  {
+    "name": "12 take possession",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/12_take_possession.svg"
+  },
+  {
+    "name": "13 start dribble",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/13_start_dribble.svg"
+  },
+  {
+    "name": "14 pass ball",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/14_pass_ball.svg"
+  },
+  {
+    "name": "15 launch ball",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/15_launch_ball.svg"
+  },
+  {
+    "name": "16 defend shot",
+    "category": "hud",
+    "path": "/library/assets/svg/hud/16_defend_shot.svg"
+  },
+  {
+    "name": "menu highlight selected",
+    "category": "svg",
+    "path": "/library/assets/svg/menu_highlight_selected.svg"
+  },
+  {
+    "name": "swatch black selected",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_black_selected.svg"
+  },
+  {
+    "name": "swatch cobalt",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_cobalt.svg"
+  },
+  {
+    "name": "swatch crimson",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_crimson.svg"
+  },
+  {
+    "name": "swatch forest green",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_forest_green.svg"
+  },
+  {
+    "name": "swatch grey",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_grey.svg"
+  },
+  {
+    "name": "swatch lime",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_lime.svg"
+  },
+  {
+    "name": "swatch none",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_none.svg"
+  },
+  {
+    "name": "swatch orange",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_orange.svg"
+  },
+  {
+    "name": "swatch pink",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_pink.svg"
+  },
+  {
+    "name": "swatch purple",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_purple.svg"
+  },
+  {
+    "name": "swatch saffron",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_saffron.svg"
+  },
+  {
+    "name": "swatch sienna",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_sienna.svg"
+  },
+  {
+    "name": "swatch sky blue",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_sky_blue.svg"
+  },
+  {
+    "name": "swatch titanium white",
+    "category": "swatches",
+    "path": "/library/assets/svg/swatches/swatch_titanium_white.svg"
+  },
+  {
+    "name": "antenna boost",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/antenna_boost.svg"
+  },
+  {
+    "name": "button prompt f",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/button_prompt_f.svg"
+  },
+  {
+    "name": "car body",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/car_body.svg"
+  },
+  {
+    "name": "checkmark equipped",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/checkmark_equipped.svg"
+  },
+  {
+    "name": "controller prompt",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/controller_prompt.svg"
+  },
+  {
+    "name": "decal paint",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/decal_paint.svg"
+  },
+  {
+    "name": "engine sound anthem",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/engine_sound_anthem.svg"
+  },
+  {
+    "name": "filter search",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/filter_search.svg"
+  },
+  {
+    "name": "goal explosion",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/goal_explosion.svg"
+  },
+  {
+    "name": "l1 button",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/l1_button.svg"
+  },
+  {
+    "name": "new indicator",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/new_indicator.svg"
+  },
+  {
+    "name": "quick menu",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/quick_menu.svg"
+  },
+  {
+    "name": "r1 button",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/r1_button.svg"
+  },
+  {
+    "name": "topper",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/topper.svg"
+  },
+  {
+    "name": "trail",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/trail.svg"
+  },
+  {
+    "name": "wheels",
+    "category": "tabs",
+    "path": "/library/assets/svg/tabs/wheels.svg"
+  },
+  {
+    "name": "icon 001 party",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_001_party.svg"
+  },
+  {
+    "name": "icon 002 search",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_002_search.svg"
+  },
+  {
+    "name": "icon 003 currency",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_003_currency.svg"
+  },
+  {
+    "name": "icon 004 player avatar",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_004_player_avatar.svg"
+  },
+  {
+    "name": "icon 005 chat indicator",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_005_chat_indicator.svg"
+  },
+  {
+    "name": "icon 006 party add",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_006_party_add.svg"
+  },
+  {
+    "name": "icon 007 notif badge",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_007_notif_badge.svg"
+  },
+  {
+    "name": "icon 008 status indicator",
+    "category": "ui",
+    "path": "/library/assets/svg/ui/icon_008_status_indicator.svg"
+  }
+]
