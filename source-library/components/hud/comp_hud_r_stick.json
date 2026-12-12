@@ -1,0 +1,19 @@
+{
+ "id": "comp_hud_r_stick",
+ "name": "R stick glyph",
+ "category": "hud",
+ "description": "R-stick glyph used by Reset Kickoff",
+ "source_references": [
+  "AI sheet"
+ ],
+ "associated_assets": [
+  "assets/svg/hud/05_r_stick.svg"
+ ],
+ "dimensions": "not_measured",
+ "styling": {},
+ "states": [],
+ "animation_refs": [],
+ "confidence": 0.3,
+ "status": "partially_documented",
+ "notes": ""
+}

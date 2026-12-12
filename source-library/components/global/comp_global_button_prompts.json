@@ -1,0 +1,60 @@
+{
+ "id": "comp_global_button_prompts",
+ "name": "Button prompt glyphs (L1, R1, F, d-pad)",
+ "category": "global",
+ "description": "Controller/keyboard glyphs used in hints",
+ "source_references": [
+  "root-47",
+  "AI sheet 1000568030"
+ ],
+ "associated_assets": [
+  "assets/svg/tabs/l1_button.svg",
+  "assets/svg/tabs/r1_button.svg",
+  "assets/svg/tabs/button_prompt_f.svg",
+  "assets/svg/tabs/controller_prompt.svg"
+ ],
+ "dimensions": [
+  {
+   "element": "gar_hint_l1",
+   "screen": "garage",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 185,
+    "y": 686,
+    "width": 29,
+    "height": 26
+   },
+   "normalized_bounds": {
+    "x": 0.0964,
+    "y": 0.6352,
+    "width": 0.0151,
+    "height": 0.0241
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "gar_hint_r1",
+   "screen": "garage",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 881,
+    "y": 673,
+    "width": 29,
+    "height": 24
+   },
+   "normalized_bounds": {
+    "x": 0.4589,
+    "y": 0.6231,
+    "width": 0.0151,
+    "height": 0.0222
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {},
+ "states": [],
+ "animation_refs": [],
+ "confidence": 0.4,
+ "status": "partially_documented",
+ "notes": ""
+}

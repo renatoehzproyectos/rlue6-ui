@@ -1,12 +1,7 @@
-const fs = require("fs");
-const path = require("path");
-const root = process.cwd();
-const out = path.join(root, "dist");
-fs.rmSync(out, { recursive: true, force: true });
-fs.mkdirSync(out, { recursive: true });
-for (const item of ["index.html", "style.css", "app.js", "public", "library"]) {
-  const from = path.join(root, item);
-  const to = path.join(out, item);
-  if (fs.existsSync(from)) fs.cpSync(from, to, { recursive: true });
+const fs=require("fs"),path=require("path");
+const root=process.cwd(),out=path.join(root,"dist");
+fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
+for(const name of ["index.html","style.css","app.js","public","source-library"]){
+ const src=path.join(root,name);if(fs.existsSync(src))fs.cpSync(src,path.join(out,name),{recursive:true});
 }
-console.log("Static UI built into dist/");
+console.log("Built independent component UI to dist/");

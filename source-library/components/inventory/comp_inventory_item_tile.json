@@ -1,0 +1,43 @@
+{
+ "id": "comp_inventory_item_tile",
+ "name": "Item tile",
+ "category": "inventory",
+ "description": "Navy dotted tile (topper/trail art), new-dot, equipped check, selection border",
+ "source_references": [
+  "root-47"
+ ],
+ "associated_assets": [
+  "assets/extracted/keyed/items/"
+ ],
+ "dimensions": [
+  {
+   "element": "gar_tile_selected",
+   "screen": "garage",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 187,
+    "y": 745,
+    "width": 219,
+    "height": 112
+   },
+   "normalized_bounds": {
+    "x": 0.0974,
+    "y": 0.6898,
+    "width": 0.1141,
+    "height": 0.1037
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {},
+ "states": [
+  "default",
+  "selected",
+  "equipped",
+  "empty_placeholder"
+ ],
+ "animation_refs": [],
+ "confidence": 0.4,
+ "status": "partially_documented",
+ "notes": "tile art comes from AI sheet; unverified vs game"
+}

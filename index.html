@@ -1,73 +1,71 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#090d16">
-  <meta name="description" content="Recreación navegable de la interfaz Rocket League UE6 basada en capturas de referencia documentadas.">
-  <title>Rocket League UE6 — UI Recreation</title>
-  <link rel="stylesheet" href="/style.css">
-</head>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a101b"><title>Rocket League UE6 · UI recreation</title><link rel="stylesheet" href="/style.css"></head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="Inicio">
-      <span class="brand-mark">RL</span>
-      <span><b>ROCKET LEAGUE</b><small>UE6 · UI RECREATION</small></span>
-    </a>
-    <nav class="tabs" aria-label="Pantallas">
-      <button class="tab active" data-screen="main-menu">MENÚ</button>
-      <button class="tab" data-screen="selector">MODOS</button>
-      <button class="tab" data-screen="garage">GARAGE</button>
-      <button class="tab" data-screen="gameplay">GAMEPLAY HUD</button>
-      <button class="tab" data-screen="assets">ASSETS</button>
-    </nav>
-    <div class="top-actions">
-      <button id="fitBtn" class="icon-btn" title="Ajustar pantalla" aria-label="Ajustar pantalla">⛶</button>
-      <button id="infoBtn" class="icon-btn" title="Información" aria-label="Información">ⓘ</button>
-    </div>
-  </header>
-
-  <main>
-    <section id="viewer" class="viewer">
-      <div class="frame-wrap" id="frameWrap">
-        <div class="game-frame" id="gameFrame">
-          <img id="referenceImage" src="/public/references/main-menu.png" alt="Captura de referencia del menú principal">
-          <div id="hotspots" class="hotspots"></div>
-          <div class="frame-label" id="frameLabel">MAIN MENU · REFERENCIA RECTIFICADA</div>
-        </div>
-      </div>
-      <div class="bottomline">
-        <span id="screenDescription">Menú principal · selección PLAY.</span>
-        <span class="source-tag"><i></i> CAPTURA REAL · NO MOCKUP INVENTADO</span>
-      </div>
-    </section>
-
-    <section id="assetView" class="asset-view hidden">
-      <div class="asset-head">
-        <div><p class="eyebrow">BIBLIOTECA EXTRAÍDA</p><h1>Asset browser</h1><p>SVG presentes en el ZIP entregado por Claude. Los elementos son referencias del proyecto, no todos están verificados como assets originales del juego.</p></div>
-        <input id="assetSearch" type="search" placeholder="Buscar icono, boost, button..." aria-label="Buscar assets">
-      </div>
-      <div class="filters" id="assetFilters"></div>
-      <div class="asset-grid" id="assetGrid"></div>
-    </section>
-  </main>
-
-  <div class="modal hidden" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
-    <div class="modal-card">
-      <button class="modal-close" id="closeInfo" aria-label="Cerrar">×</button>
-      <p class="eyebrow">NOTA DE FIDELIDAD</p>
-      <h2 id="infoTitle">Basado en las referencias entregadas</h2>
-      <p>Esta web muestra las capturas rectificadas originales del archivo como base visual para conservar la mayor fidelidad posible a lo que realmente se observa. La navegación permite cambiar entre las cuatro pantallas documentadas.</p>
-      <ul>
-        <li>La biblioteca estima que su confianza global es 0,36/1.</li>
-        <li>La geometría está estimada; el informe indica un margen aproximado de ±15–30 px a 1080p.</li>
-        <li>Los fotogramas provienen de grabaciones de pantalla y conservan limitaciones de nitidez, perspectiva y compresión.</li>
-        <li>Los menús de ajustes, inventario, resultados y otras pantallas no tienen evidencia suficiente en el ZIP.</li>
-      </ul>
-      <p class="modal-foot">No se han inventado pantallas ausentes ni se presentan estimaciones como medidas exactas.</p>
-    </div>
+<div class="app-shell">
+<header class="global-top">
+  <div class="social-pill"><img src="/assets/svg/ui/icon_001_party.svg"><img src="/assets/svg/ui/icon_002_search.svg"><img src="/assets/svg/ui/icon_003_currency.svg"><span>0</span></div>
+  <div class="top-center"><span class="season-mark">RL</span><span>ROCKET LEAGUE</span></div>
+  <div class="profile"><img src="/assets/svg/ui/icon_004_player_avatar.svg"><i></i><span>0</span></div>
+</header>
+<main id="screen-main" class="screen active">
+  <div class="arena-scene menu-scene">
+    <div class="arena-sky"></div><div class="arena-roof"></div><div class="arena-lights"></div>
+    <div class="arena-stands"></div><div class="arena-horizon"></div><div class="arena-turf"></div>
+    <div class="field-line field-center"></div><div class="field-line field-left"></div><div class="field-line field-right"></div>
+    <div class="car-3d octane" aria-hidden="true"><div class="car-shadow"></div><div class="car-body"><i class="windshield"></i><i class="side-window"></i><i class="hood"></i><i class="rear"></i></div><div class="wheel w1"></div><div class="wheel w2"></div><div class="wheel w3"></div><div class="wheel w4"></div><div class="car-glow"></div></div>
   </div>
+  <div class="main-menu">
+    <div class="menu-highlight"></div>
+    <button class="menu-choice selected" data-go="selector">PLAY</button>
+    <button class="menu-choice" data-go="garage">GARAGE</button>
+    <button class="menu-choice muted">TRAINING</button>
+    <button class="menu-choice muted">SHOP</button>
+    <button class="menu-choice muted">ROCKET PASS</button>
+  </div>
+  <div class="bottom-chat"><img src="/assets/svg/ui/icon_005_chat_indicator.svg"> CHAT <small>(DOUBLE-TAP)</small></div>
+  <div class="screen-corner">UE6 · FRONT END</div>
+</main>
 
-  <script src="/app.js"></script>
-</body>
-</html>
+<main id="screen-selector" class="screen selector-screen">
+  <div class="selector-bg"><div class="wave wave-a"></div><div class="wave wave-b"></div><div class="wave wave-c"></div></div>
+  <div class="selector-heading"><span>PLAY</span><b>SELECT A MODE</b></div>
+  <div class="mode-cards">
+    <button class="mode-card focused" data-go="gameplay"><div class="card-art red-art"><div class="art-ball"></div><div class="art-car red-car"></div><div class="art-sparks"></div></div><span class="card-kicker">CASUAL</span><strong>UNRANKED 2V2</strong><small>2v2 · CASUAL</small><i class="card-arrow">›</i></button>
+    <button class="mode-card" data-go="gameplay"><div class="card-art blue-art"><div class="art-ball"></div><div class="art-car blue-car"></div><div class="art-rings"></div></div><span class="card-kicker">TRAINING</span><strong>JUEGO LIBRE</strong><small>FREE PLAY</small><i class="card-arrow">›</i></button>
+    <button class="mode-card" data-go="gameplay"><div class="card-art grey-art"><div class="art-ball"></div><div class="art-car grey-car"></div><div class="art-grid"></div></div><span class="card-kicker">CUSTOM</span><strong>PARTIDO PERSONALIZADO</strong><small>CREATE A MATCH</small><i class="card-arrow">›</i></button>
+  </div>
+  <div class="selector-footer"><span>◀ <b>BACK</b></span><span>CHOOSE A PLAYLIST</span><span><b>SELECT</b> ↵</span></div>
+</main>
+
+<main id="screen-garage" class="screen garage-screen">
+  <div class="garage-backdrop"><div class="garage-grid"></div><div class="garage-platform"></div>
+    <div class="car-3d garage-car"><div class="car-shadow"></div><div class="car-body"><i class="windshield"></i><i class="side-window"></i><i class="hood"></i><i class="rear"></i></div><div class="wheel w1"></div><div class="wheel w2"></div><div class="wheel w3"></div><div class="wheel w4"></div><div class="car-glow"></div></div>
+  </div>
+  <div class="garage-side"><div class="garage-title"><span>PRESET 01</span><h1>OCTANE</h1><p>BLUE TEAM · ORANGE TEAM</p></div><div class="paint-label">PRIMARY COLOR</div><div class="paint-swatches"><button class="paint active" style="--sw:#2d5fc9"></button><button class="paint" style="--sw:#c51d26"></button><button class="paint" style="--sw:#168d57"></button><button class="paint" style="--sw:#e4e6ec"></button><button class="paint" style="--sw:#d5a51a"></button><button class="paint" style="--sw:#8b39bb"></button></div></div>
+  <div class="garage-inventory">
+    <div class="inventory-heading"><div><small>GARAGE / CUSTOMIZE CAR</small><h2>RASTRO</h2></div><div class="inventory-tools"><span> L1 </span><b>◀</b><span>R1</span><button>⌕</button><button>☷</button></div></div>
+    <div class="category-tabs"><button class="active"><img src="/assets/svg/tabs/trail.svg">RASTRO</button><button><img src="/assets/svg/tabs/car_body.svg">CARROCERÍA</button><button><img src="/assets/svg/tabs/wheels.svg">RUEDAS</button><button><img src="/assets/svg/tabs/topper.svg">ADORNO</button><button><img src="/assets/svg/tabs/antenna_boost.svg">ANTENA</button><button><img src="/assets/svg/tabs/goal_explosion.svg">GOL</button><button><img src="/assets/svg/tabs/decal_paint.svg">PINTURA</button><button><img src="/assets/svg/tabs/engine_sound_anthem.svg">MOTOR</button></div>
+    <div class="item-grid" id="itemGrid"></div>
+  </div>
+  <aside class="item-info"><div class="rarity">● CLÁSICO</div><h2>TRAIL CLÁSICO</h2><p>Un rastro clásico para tu vehículo.</p><div class="item-preview"><img src="/assets/inventory/trail_classic.png" alt="Trail clásico"></div><button class="blue-button">ACCIONES DE OBJETO</button><button class="white-button">PERSONALIZAR</button></aside>
+  <div class="garage-bottom"><img src="/assets/svg/tabs/quick_menu.svg"> ABRIR MENÚ RÁPIDO</div>
+</main>
+
+<main id="screen-gameplay" class="screen gameplay-screen">
+  <div class="game-world"><div class="game-sky"></div><div class="stadium-top"></div><div class="stadium-crowd"></div><div class="pitch"></div><div class="pitch-center"></div><div class="pitch-line"></div><div class="goal goal-left"></div><div class="goal goal-right"></div><div class="ball"></div><div class="game-car"></div></div>
+  <div class="game-vignette"></div>
+  <div class="action-prompts">
+    <div><img src="/assets/svg/hud/11_reset_kickoff.svg"><span>Reset Kickoff</span></div>
+    <div><img src="/assets/svg/hud/12_take_possession.svg"><span>Take Possession</span></div>
+    <div><img src="/assets/svg/hud/13_start_dribble.svg"><span>Start Dribble</span></div>
+    <div><img src="/assets/svg/hud/14_pass_ball.svg"><span>Pass Ball</span></div>
+    <div><img src="/assets/svg/hud/15_launch_ball.svg"><span>Launch Ball</span></div>
+    <div><img src="/assets/svg/hud/16_defend_shot.svg"><span>Defend Shot</span></div>
+  </div>
+  <div class="boost-widget"><img class="boost-ring" src="/assets/svg/hud/03_boost_meter_full.svg"><img class="infinity" src="/assets/svg/hud/02_infinity_sym.svg"></div>
+  <div class="ballcam"><img src="/assets/svg/hud/04_ball_cam.svg"><span>BALL CAM</span></div>
+  <div class="dev-label">FREE PLAY · DEV HUD</div>
+</main>
+<footer class="bottom-nav"><button data-go="main">MAIN MENU</button><button data-go="selector">PLAYLISTS</button><button data-go="garage">GARAGE</button><button data-go="gameplay">GAMEPLAY HUD</button><span>INTERACTIVE COMPONENT RECREATION · 1920×1080 DESIGN GRID</span></footer>
+</div>
+<script src="/app.js"></script></body></html>

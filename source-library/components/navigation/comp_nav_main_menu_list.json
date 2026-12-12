@@ -1,0 +1,117 @@
+{
+ "id": "comp_nav_main_menu_list",
+ "name": "Main menu list",
+ "category": "navigation",
+ "description": "Vertical list PLAY/GARAGE/TRAINING/SHOP/ROCKET PASS",
+ "source_references": [
+  "main-00..52"
+ ],
+ "associated_assets": [],
+ "dimensions": [
+  {
+   "element": "mm_item_play",
+   "screen": "main_menu",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 95,
+    "y": 316,
+    "width": 136,
+    "height": 59
+   },
+   "normalized_bounds": {
+    "x": 0.0495,
+    "y": 0.2926,
+    "width": 0.0708,
+    "height": 0.0546
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "mm_item_garage",
+   "screen": "main_menu",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 90,
+    "y": 422,
+    "width": 181,
+    "height": 50
+   },
+   "normalized_bounds": {
+    "x": 0.0469,
+    "y": 0.3907,
+    "width": 0.0943,
+    "height": 0.0463
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "mm_item_training",
+   "screen": "main_menu",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 92,
+    "y": 522,
+    "width": 208,
+    "height": 45
+   },
+   "normalized_bounds": {
+    "x": 0.0479,
+    "y": 0.4833,
+    "width": 0.1083,
+    "height": 0.0417
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "mm_item_shop",
+   "screen": "main_menu",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 92,
+    "y": 620,
+    "width": 119,
+    "height": 46
+   },
+   "normalized_bounds": {
+    "x": 0.0479,
+    "y": 0.5741,
+    "width": 0.062,
+    "height": 0.0426
+   },
+   "status": "estimated"
+  },
+  {
+   "element": "mm_item_rocketpass",
+   "screen": "main_menu",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 92,
+    "y": 719,
+    "width": 301,
+    "height": 50
+   },
+   "normalized_bounds": {
+    "x": 0.0479,
+    "y": 0.6657,
+    "width": 0.1568,
+    "height": 0.0463
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {
+  "typography": "type_menu_item"
+ },
+ "states": [
+  "selected",
+  "adjacent",
+  "dim"
+ ],
+ "animation_refs": [
+  "anim_menu_highlight_wipe_in",
+  "anim_menu_item_reselect"
+ ],
+ "confidence": 0.5,
+ "status": "partially_documented",
+ "notes": ""
+}

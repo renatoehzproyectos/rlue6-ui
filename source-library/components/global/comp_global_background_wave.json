@@ -1,0 +1,37 @@
+{
+ "id": "comp_global_background_wave",
+ "name": "Wave-texture background",
+ "category": "global",
+ "description": "Diagonal wave texture used on selector and transition backgrounds",
+ "source_references": [
+  "sele-13",
+  "anim-02"
+ ],
+ "associated_assets": [],
+ "dimensions": [
+  {
+   "element": "sel_background",
+   "screen": "selector",
+   "reference_resolution": "1920x1080",
+   "bounds": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080
+   },
+   "normalized_bounds": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 1.0,
+    "height": 1.0
+   },
+   "status": "estimated"
+  }
+ ],
+ "styling": {},
+ "states": [],
+ "animation_refs": [],
+ "confidence": 0.2,
+ "status": "undocumented_asset_missing",
+ "notes": "No clean asset; texture visible only in footage"
+}
